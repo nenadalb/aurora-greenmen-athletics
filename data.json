@@ -1,0 +1,867 @@
+{
+  "updatedAt": "2026-11-28T15:30:53.782Z",
+  "source": "DragonFly Athletics",
+  "note": "Initial verified public-source snapshot: 2026–27 ice hockey schedule and 2026 football results/staff. Other sports appear in the directory and are populated by the scheduled refresh when public source data can be identified.",
+  "sports": [
+    {
+      "name": "Baseball",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BA",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BA",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/staff/"
+      },
+      "code": "BA",
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Boys Basketball",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "BB",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=M",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=M",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Girls Basketball",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "BB",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=W",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=W",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Cross Country",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "CC",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=CC",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=CC",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Football",
+      "events": [
+        {
+          "id": "football-1",
+          "dateLabel": "Fri Aug 21, 2026",
+          "time": "7:00 PM",
+          "opponent": "Stow-Munroe Falls",
+          "home": true,
+          "venue": "Aurora High School",
+          "status": "Final",
+          "result": "W 36-34",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-2",
+          "dateLabel": "Fri Aug 28, 2026",
+          "time": "7:00 PM",
+          "opponent": "Riverside",
+          "home": false,
+          "venue": "Riverside",
+          "status": "Final",
+          "result": "L 13-40",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Riverside%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-3",
+          "dateLabel": "Fri Sep 4, 2026",
+          "time": "7:00 PM",
+          "opponent": "Tallmadge",
+          "home": true,
+          "venue": "Aurora High School",
+          "status": "Final",
+          "result": "L 14-24",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-4",
+          "dateLabel": "Thu Sep 10, 2026",
+          "time": "7:00 PM",
+          "opponent": "Mayfield",
+          "home": false,
+          "venue": "Mayfield",
+          "status": "Final",
+          "result": "L 0-40",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Mayfield%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-5",
+          "dateLabel": "Fri Sep 18, 2026",
+          "time": "7:00 PM",
+          "opponent": "Twinsburg",
+          "home": true,
+          "venue": "Aurora High School",
+          "status": "Final",
+          "result": "W 28-7",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-6",
+          "dateLabel": "Fri Sep 25, 2026",
+          "time": "7:00 PM",
+          "opponent": "Revere",
+          "home": false,
+          "venue": "Revere",
+          "status": "Final",
+          "result": "L 14-24",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Revere%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-7",
+          "dateLabel": "Fri Oct 2, 2026",
+          "time": "7:00 PM",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "Kenston",
+          "status": "Final",
+          "result": "L 8-21",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Kenston%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-8",
+          "dateLabel": "Fri Oct 9, 2026",
+          "time": "7:00 PM",
+          "opponent": "Brecksville-Broadview Heights",
+          "home": true,
+          "venue": "Aurora High School",
+          "status": "Final",
+          "result": "W 27-21",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-9",
+          "dateLabel": "Fri Oct 16, 2026",
+          "time": "7:00 PM",
+          "opponent": "Barberton",
+          "home": false,
+          "venue": "Barberton",
+          "status": "Final",
+          "result": "W 40-18",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Barberton%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        },
+        {
+          "id": "football-10",
+          "dateLabel": "Fri Oct 23, 2026",
+          "time": "7:00 PM",
+          "opponent": "Copley",
+          "home": true,
+          "venue": "Aurora High School",
+          "status": "Final",
+          "result": "W 28-24",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+        }
+      ],
+      "roster": [],
+      "staff": [
+        {
+          "name": "Bob Mihalik",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Laurie Berger",
+          "role": "Assistant Coach"
+        }
+      ],
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=FB",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/staff/",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/roster/",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=FB",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/staff/"
+      },
+      "code": "FB",
+      "dataStatus": {
+        "schedule": "Existing source snapshot; refresh for latest",
+        "roster": "Not yet retrieved",
+        "staff": "Existing source snapshot"
+      }
+    },
+    {
+      "name": "Boys Golf",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "GO",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=M",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=M",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Girls Golf",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "GO",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=W",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=W",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Gymnastics",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "GY",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GY",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GY",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Ice Hockey",
+      "events": [
+        {
+          "id": "ice-hockey-1",
+          "dateLabel": "Fri Oct 30, 2026",
+          "time": "7:40 PM",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "The Pond",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-2",
+          "dateLabel": "Fri Nov 6, 2026",
+          "time": "4:30 PM",
+          "opponent": "Orange High School / Brady Middle School",
+          "home": true,
+          "venue": "The Pond",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-3",
+          "dateLabel": "Sat Nov 7, 2026",
+          "time": "7:50 PM",
+          "opponent": "Chagrin Falls Schools",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-4",
+          "dateLabel": "Tue Nov 10, 2026",
+          "time": "8:40 PM",
+          "opponent": "Solon",
+          "home": false,
+          "venue": "Gilmour Academy",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Gilmour%20Academy%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-5",
+          "dateLabel": "Fri Nov 13, 2026",
+          "time": "7:30 PM",
+          "opponent": "Cleveland Heights",
+          "home": false,
+          "venue": "Cleveland Heights Pavilion Ice Rink",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Cleveland%20Heights%20Pavilion%20Ice%20Rink%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-6",
+          "dateLabel": "Sun Nov 15, 2026",
+          "time": "3:50 PM",
+          "opponent": "Chagrin Falls Schools",
+          "home": false,
+          "venue": "The Pond",
+          "status": "Cancelled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-7",
+          "dateLabel": "Sat Nov 21, 2026",
+          "time": "3:30 PM",
+          "opponent": "Mayfield",
+          "home": false,
+          "venue": "Gilmour Academy Ice Arena Rink #1",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Gilmour%20Academy%20Ice%20Arena%20Rink%20%231%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-8",
+          "dateLabel": "Sun Nov 22, 2026",
+          "time": "1:40 PM",
+          "opponent": "Stow-Munroe Falls",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-9",
+          "dateLabel": "Fri Nov 27, 2026",
+          "time": "12:00 PM",
+          "opponent": "Nordonia Thanksgiving Tourney",
+          "home": true,
+          "venue": "Gilmour Academy Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Gilmour%20Academy%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-10",
+          "dateLabel": "Fri Dec 4, 2026",
+          "time": "5:10 PM",
+          "opponent": "Solon",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-11",
+          "dateLabel": "Sun Dec 6, 2026",
+          "time": "3:00 PM",
+          "opponent": "Strongsville",
+          "home": false,
+          "venue": "BAM Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=BAM%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-12",
+          "dateLabel": "Fri Dec 11, 2026",
+          "time": "4:10 PM",
+          "opponent": "Kenston",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-13",
+          "dateLabel": "Sat Dec 19, 2026",
+          "time": "6:40 PM",
+          "opponent": "Cleveland Heights",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-14",
+          "dateLabel": "Sat Jan 2, 2027",
+          "time": "8:50 PM",
+          "opponent": "Canfield",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-15",
+          "dateLabel": "Sun Jan 10, 2027",
+          "time": "5:00 PM",
+          "opponent": "Canfield",
+          "home": false,
+          "venue": "Covelli Center",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Covelli%20Center%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-16",
+          "dateLabel": "Sat Jan 16, 2027",
+          "time": "5:30 PM",
+          "opponent": "Cuyahoga Valley Christian Academy",
+          "home": false,
+          "venue": "Dan Kostel Recreation Center",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Dan%20Kostel%20Recreation%20Center%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-17",
+          "dateLabel": "Sun Jan 17, 2027",
+          "time": "3:50 PM",
+          "opponent": "Orange High School / Brady Middle School",
+          "home": false,
+          "venue": "The Pond",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-18",
+          "dateLabel": "Sat Jan 23, 2027",
+          "time": "5:15 PM",
+          "opponent": "Stow-Munroe Falls",
+          "home": false,
+          "venue": "Kent State Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Kent%20State%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-19",
+          "dateLabel": "Sun Jan 24, 2027",
+          "time": "3:50 PM",
+          "opponent": "Mayfield",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        },
+        {
+          "id": "ice-hockey-20",
+          "dateLabel": "Sat Jan 30, 2027",
+          "time": "6:40 PM",
+          "opponent": "Normandy",
+          "home": true,
+          "venue": "The Pond Ice Arena",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "streamUrl": "",
+          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+        }
+      ],
+      "roster": [],
+      "staff": [],
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/staff/"
+      },
+      "code": "IH",
+      "dataStatus": {
+        "schedule": "Existing source snapshot; refresh for latest",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Boys Lacrosse",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "LA",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=M",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=M",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Girls Lacrosse",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "LA",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=W",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=W",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Boys Soccer",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "SO",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=M",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=M",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Girls Soccer",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "SO",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=W",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=W",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Softball",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "SB",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SB",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SB",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Swimming and Diving",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "SW",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SW",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SW",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Boys Tennis",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "TE",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=M",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=M",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Girls Tennis",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "TE",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=W",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=W",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Track and Field",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "TO",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TO",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TO",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Volleyball",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "VB",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=VB",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=VB",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    },
+    {
+      "name": "Wrestling",
+      "events": [],
+      "roster": [],
+      "staff": [],
+      "code": "WR",
+      "links": {
+        "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=WR",
+        "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=WR",
+        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/roster/",
+        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/staff/",
+        "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/",
+        "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/schedule/",
+        "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/roster/",
+        "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/staff/"
+      },
+      "dataStatus": {
+        "schedule": "Not yet retrieved in this package",
+        "roster": "Not yet retrieved",
+        "staff": "Not yet retrieved"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Aurora All Sports Boosters",
+      "url": "https://auroraallsportsboosters.org/",
+      "description": "Official sports directory and links to DragonFly sport pages"
+    },
+    {
+      "name": "MaxPreps Aurora Greenmen",
+      "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/",
+      "description": "Supplemental schedules, results, rosters and staff where available"
+    }
+  ],
+  "logoPolicy": {
+    "primary": "public/greenmen-logo.png",
+    "primaryDescription": "Exact user-supplied image; no generated or substituted Aurora logo.",
+    "opponentLogos": "Display only when a matching event page supplies a verified official opponent asset. Otherwise omit the logo.",
+    "districtLogo": "Optional only if sourced directly from Aurora City Schools; not used in this build."
+  },
+  "refreshNotes": "This package contains the 20-sport directory and prior event snapshot. The GitHub Actions refresh workflow is configured to recheck DragonFly every four hours and attempt supplemental MaxPreps schedule/roster/staff extraction. Dynamic pages may block automated extraction; missing data is labeled rather than invented."
+}
