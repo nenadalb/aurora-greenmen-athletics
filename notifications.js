@@ -17,6 +17,21 @@ export function setNotificationsEnabled(on) {
   } catch { /* storage unavailable */ }
 }
 
+/** Phones (Android Chrome, installed apps) only allow notifications through the service worker. */
+async function showNotification(title, body) {
+  const options = { body, icon: LOGO_URL, badge: LOGO_URL, tag: body };
+  try {
+    const registration = await navigator.serviceWorker?.getRegistration();
+    if (registration) {
+      await registration.showNotification(title, options);
+      return;
+    }
+  } catch { /* fall through */ }
+  try {
+    new Notification(title, options);
+  } catch { /* not supported */ }
+}
+
 /** Compare event statuses to the last snapshot and show a browser notification per change. */
 export function checkForChanges(data) {
   try {
@@ -37,9 +52,7 @@ export function checkForChanges(data) {
     localStorage.setItem(SNAPSHOT_KEY, JSON.stringify(current));
 
     if (changes.length && 'Notification' in window && Notification.permission === 'granted') {
-      changes.slice(0, 4).forEach((body) => {
-        new Notification('Aurora Greenmen schedule update', { body, icon: LOGO_URL });
-      });
+      changes.slice(0, 4).forEach((body) => showNotification('Aurora Greenmen schedule update', body));
     }
   } catch { /* never let alerts break the app */ }
 }

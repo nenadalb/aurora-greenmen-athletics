@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import EventCard from './EventCard';
 import Hero from './Hero';
+import { InstallBar, InstallHeaderButton, InstallHelp, useInstall } from './InstallButton';
 import { ResultSources, RosterPanels, StaffPanels, VenuePanels } from './TeamPanels';
 import {
   DATA_URL, DRAGONFLY_SCHEDULE, FALLBACK_DATA, LOGO_URL, MEET_BASED, REFRESH_INTERVAL_MS, RESULT_SOURCES,
@@ -49,6 +50,8 @@ export default function App() {
   const [notice, setNotice] = useState('');
   const [alertsOn, setAlertsOn] = useState(notificationsEnabled);
   const [, setTick] = useState(0);
+  const [online, setOnline] = useState(() => navigator.onLine);
+  const install = useInstall();
 
   const load = useCallback(async (force = false) => {
     setBusy(true);
@@ -72,11 +75,17 @@ export default function App() {
     const refresh = setInterval(load, REFRESH_INTERVAL_MS);
     const clock = setInterval(() => setTick((n) => n + 1), 60 * 1000); // keeps "x min ago" current
     const onFocus = () => load();
+    const goOnline = () => { setOnline(true); load(true); };
+    const goOffline = () => setOnline(false);
     window.addEventListener('focus', onFocus);
+    window.addEventListener('online', goOnline);
+    window.addEventListener('offline', goOffline);
     return () => {
       clearInterval(refresh);
       clearInterval(clock);
       window.removeEventListener('focus', onFocus);
+      window.removeEventListener('online', goOnline);
+      window.removeEventListener('offline', goOffline);
     };
   }, [load]);
 
@@ -213,6 +222,7 @@ export default function App() {
             <span className={`fresh ${stale ? 'stale' : ''}`} title={data.updatedAt ? new Date(data.updatedAt).toLocaleString() : ''}>
               <i />{data.updatedAt ? `Updated ${timeAgo(data.updatedAt)}` : 'Awaiting first update'}
             </span>
+            <InstallHeaderButton install={install} />
             <button className={`iconBtn ${alertsOn ? 'on' : ''}`} onClick={toggleAlerts} aria-pressed={alertsOn}>
               {alertsOn ? <BellRing size={16} /> : <Bell size={16} />}
               <span>{alertsOn ? 'Alerts on' : 'Get alerts'}</span>
@@ -225,6 +235,8 @@ export default function App() {
         </div>
       </header>
 
+      <InstallBar install={install} />
+      <InstallHelp install={install} />
       <div id="top" />
       <Hero next={next} stats={stats} season={season} onOpenSport={chooseSport} />
 
@@ -236,6 +248,12 @@ export default function App() {
               <b>Recent schedule changes</b>
               {changes.map((c) => <span key={c.eventId}>{c.message}</span>)}
             </div>
+          </div>
+        )}
+        {!online && (
+          <div className="banner warn">
+            <AlertCircle size={18} />
+            <div>You're offline. Showing the last saved schedule{data.updatedAt ? ` (updated ${timeAgo(data.updatedAt)})` : ''}. Scores and cancellations refresh when you're back online.</div>
           </div>
         )}
         {notice && (
