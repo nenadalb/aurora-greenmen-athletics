@@ -34,21 +34,28 @@ export const FALLBACK_DATA = {
   sources: [],
 };
 
-/* Where to double-check results for each sport (sites recommended for Ohio high school sports). */
+/* Where to double-check results for each sport. Aurora-specific team pages are used where we have them. */
+const now = new Date();
+const SEASON_START = now.getMonth() >= 7 ? now.getFullYear() : now.getFullYear() - 1; // school year starts in August
+
 const BAUM = { name: "Baum's Page", url: 'https://www.baumspage.com/' };
 const OHSAA = { name: 'OHSAA', url: 'https://www.ohsaa.org/' };
 const OHIOVARSITY = { name: 'OhioVarsity', url: 'https://www.ohiovarsity.com/' };
-const MILESPLIT = { name: 'MileSplit Ohio', url: 'https://oh.milesplit.com/' };
-const ATHLETICNET = { name: 'Athletic.net', url: 'https://www.athletic.net/track-and-field-outdoor/usa/high-school/ohio' };
+const MILESPLIT_AURORA = { name: 'MileSplit — Aurora', url: 'https://oh.milesplit.com/teams/9384-aurora' };
+const ATHLETICNET_XC = { name: 'Athletic.net — Aurora XC', url: `https://www.athletic.net/team/8435/cross-country/${SEASON_START}` };
+const ATHLETICNET_TRACK = { name: 'Athletic.net — Aurora Track', url: `https://www.athletic.net/team/8435/track-and-field-outdoor/${SEASON_START + 1}` };
+const SWIMCLOUD_AURORA = { name: 'SwimCloud — Aurora', url: 'https://www.swimcloud.com/team/8771/' };
+const OHIOHSGOLF_AURORA = { name: 'OhioHSGolf — Aurora Girls', url: 'https://ohiohsgolf.com/leagues-and-conferences/suburban-league/aurora-greenmen/' };
+const IWANAMAKER = { name: 'iWanamaker', url: 'https://www.iwanamaker.com/' };
 
 export const RESULT_SOURCES = {
   Football: [{ name: 'JoeEitel.com', url: 'https://www.joeeitel.com/hsfoot/' }],
-  'Cross Country': [MILESPLIT, ATHLETICNET],
-  'Track and Field': [MILESPLIT, ATHLETICNET],
+  'Cross Country': [ATHLETICNET_XC, MILESPLIT_AURORA],
+  'Track and Field': [MILESPLIT_AURORA, ATHLETICNET_TRACK],
   Wrestling: [{ name: 'Trackwrestling', url: 'https://www.trackwrestling.com/' }, BAUM],
-  'Swimming and Diving': [{ name: 'SwimCloud', url: 'https://www.swimcloud.com/' }, BAUM],
-  'Boys Golf': [{ name: "Baum's Page", url: 'https://www.baumspage.com/indexT.php' }, { name: 'iWanamaker', url: 'https://www.iwanamaker.com/' }],
-  'Girls Golf': [{ name: "Baum's Page", url: 'https://www.baumspage.com/indexT.php' }, { name: 'iWanamaker', url: 'https://www.iwanamaker.com/' }],
+  'Swimming and Diving': [SWIMCLOUD_AURORA, BAUM],
+  'Boys Golf': [{ name: "Baum's Page (golf)", url: 'https://www.baumspage.com/indexT.php' }, IWANAMAKER],
+  'Girls Golf': [OHIOHSGOLF_AURORA, { name: "Baum's Page (golf)", url: 'https://www.baumspage.com/indexT.php' }, IWANAMAKER],
   Gymnastics: [OHSAA, OHIOVARSITY],
   'Ice Hockey': [OHSAA, OHIOVARSITY],
   'Boys Lacrosse': [OHSAA, OHIOVARSITY],

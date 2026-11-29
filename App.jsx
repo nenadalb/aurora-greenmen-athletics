@@ -7,7 +7,7 @@ import EventCard from './EventCard';
 import Hero from './Hero';
 import { ResultSources, RosterPanels, StaffPanels, VenuePanels } from './TeamPanels';
 import {
-  DATA_URL, DRAGONFLY_SCHEDULE, FALLBACK_DATA, LOGO_URL, MEET_BASED, REFRESH_INTERVAL_MS,
+  DATA_URL, DRAGONFLY_SCHEDULE, FALLBACK_DATA, LOGO_URL, MEET_BASED, REFRESH_INTERVAL_MS, RESULT_SOURCES,
 } from './constants';
 import {
   dateParts, inSchoolYear, isFinished, isPast, isStale, parseEventDate, recordFromEvents,
@@ -172,10 +172,18 @@ export default function App() {
             <h3>No {tab === 'Results' ? 'results' : 'upcoming events'} in the data feed yet</h3>
             <p>
               {currentSport && MEET_BASED.has(currentSport.name)
-                ? `${currentSport.name} results are published as meet or tournament results rather than game scores. Use the "Check results on" links above for official times, brackets and placings.`
+                ? `${currentSport.name} meets and tournaments are scored as placings and times, not game scores, so ${tab === 'Results' ? 'results' : 'schedules'} live on the team pages below.`
                 : 'New information appears here automatically as soon as it is published. Missing records are never invented.'}
             </p>
-            <Anchor className="btn solid small" href={officialLink}>Check DragonFly <ExternalLink size={14} /></Anchor>
+            {currentSport && MEET_BASED.has(currentSport.name) ? (
+              <div className="meetButtons">
+                {(RESULT_SOURCES[currentSport.name] || []).map((l) => (
+                  <Anchor key={l.name} className="btn solid small" href={l.url}>{l.name} <ExternalLink size={14} /></Anchor>
+                ))}
+              </div>
+            ) : (
+              <Anchor className="btn solid small" href={officialLink}>Check DragonFly <ExternalLink size={14} /></Anchor>
+            )}
           </div>
         );
       }

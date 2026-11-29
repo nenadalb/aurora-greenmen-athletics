@@ -137,11 +137,12 @@ for(const name of SPORTS){
 sources.push({name:'MaxPreps — Aurora Greenmen',url:MAXPREPS,description:'Supplemental schedules, results, replays, rosters and staff',type:'supplemental'});
 sources.push({name:'OhioVarsity.com — Aurora Greenmen',url:'https://www.ohiovarsity.com/tag/aurora-football/',description:'Supplemental schedules, venues and results',type:'supplemental'});
 sources.push({name:'JoeEitel.com — Ohio HS Football',url:'https://www.joeeitel.com/hsfoot/',description:'Football scores cross-check and playoff rankings',type:'supplemental'});
-sources.push({name:'MileSplit Ohio',url:'https://oh.milesplit.com/',description:'Track & field and cross country results (check meet results here)',type:'reference'});
-sources.push({name:'Athletic.net',url:'https://www.athletic.net/track-and-field-outdoor/usa/high-school/ohio',description:'Track & field and cross country meet results',type:'reference'});
+sources.push({name:'MileSplit — Aurora Track & Cross Country',url:'https://oh.milesplit.com/teams/9384-aurora',description:'Aurora team page: meet schedules, results, rosters (opens on the site; not read automatically)',type:'reference'});
+sources.push({name:'Athletic.net — Aurora XC & Track',url:`https://www.athletic.net/team/8435/cross-country/${SY.startYear}`,description:`Aurora team pages for cross country and track & field ${SY.startYear+1} (opens on the site; not read automatically)`,type:'reference'});
 sources.push({name:'Trackwrestling',url:'https://www.trackwrestling.com/',description:'Wrestling tournament brackets and bout results',type:'reference'});
 sources.push({name:"Baum's Page",url:'https://www.baumspage.com/',description:'Ohio tournament entries, seeding and postseason results',type:'reference'});
-sources.push({name:'SwimCloud',url:'https://www.swimcloud.com/',description:'Swimming times and rankings',type:'reference'});
+sources.push({name:'SwimCloud — Aurora Swimming',url:'https://www.swimcloud.com/team/8771/',description:'Aurora team page: meets, times and rankings (opens on the site; not read automatically)',type:'reference'});
+sources.push({name:'OhioHSGolf — Aurora Girls Golf',url:'https://ohiohsgolf.com/leagues-and-conferences/suburban-league/aurora-greenmen/',description:'Aurora girls golf team page and results sheet (opens on the site)',type:'reference'});
 sources.push({name:'iWanamaker',url:'https://www.iwanamaker.com/',description:'Golf scoring',type:'reference'});
 sources.push({name:'Ohio Scholastic Soccer Coaches Association',url:'https://www.ossca.org/',description:'Linked for cross-checking Ohio soccer schedules and results',type:'reference'});
 sources.push({name:'GoFan — Aurora High School',url:'https://gofan.co/school/OH119',description:'Official event tickets',type:'tickets'});
