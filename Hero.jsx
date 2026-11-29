@@ -1,6 +1,6 @@
 import { CalendarDays, ExternalLink, Clock3, MapPin, Trophy, Users } from 'lucide-react';
-import { DRAGONFLY_SCHEDULE, LOGO_URL } from '../lib/constants';
-import { dateParts, mapsUrl } from '../lib/helpers';
+import { DRAGONFLY_SCHEDULE, LOGO_URL } from './constants';
+import { dateParts, mapsUrl } from './helpers';
 
 function Stat({ icon: Icon, value, label }) {
   return (

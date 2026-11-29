@@ -1,5 +1,5 @@
 import { Clock3, ExternalLink, MapPin, Radio } from 'lucide-react';
-import { dateParts, isCancelled, isPast, mapsUrl, outcome, safeUrl, statusClass } from '../lib/helpers';
+import { dateParts, isCancelled, isPast, mapsUrl, outcome, safeUrl, statusClass } from './helpers';
 
 export default function EventCard({ event, showSport = true }) {
   const parts = dateParts(event.dateLabel);

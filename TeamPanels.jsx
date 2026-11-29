@@ -1,6 +1,6 @@
 import { ExternalLink } from 'lucide-react';
-import { DRAGONFLY_BASE, DRAGONFLY_SCHEDULE } from '../lib/constants';
-import { mapsUrl, safeUrl } from '../lib/helpers';
+import { DRAGONFLY_BASE, DRAGONFLY_SCHEDULE } from './constants';
+import { mapsUrl, safeUrl } from './helpers';
 
 function Panel({ title, children, linkHref, linkLabel }) {
   return (

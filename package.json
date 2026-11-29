@@ -7,8 +7,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "refresh": "node scripts/refresh-data.mjs",
-    "setup:browser": "playwright install chromium"
+    "refresh": "node refresh-data.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

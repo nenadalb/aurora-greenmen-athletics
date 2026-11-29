@@ -3,17 +3,17 @@ import {
   AlertCircle, Bell, BellRing, CalendarDays, ClipboardList, ExternalLink, Info,
   Radio, RefreshCw, Search, ShieldCheck, Trophy, Users, X,
 } from 'lucide-react';
-import EventCard from './components/EventCard';
-import Hero from './components/Hero';
-import { RosterPanels, StaffPanels, VenuePanels } from './components/TeamPanels';
+import EventCard from './EventCard';
+import Hero from './Hero';
+import { RosterPanels, StaffPanels, VenuePanels } from './TeamPanels';
 import {
   DATA_URL, DRAGONFLY_SCHEDULE, FALLBACK_DATA, LOGO_URL, REFRESH_INTERVAL_MS,
-} from './lib/constants';
+} from './constants';
 import {
   dateParts, isFinished, isPast, isStale, parseEventDate, recordFromEvents,
   safeUrl, sortByDate, startOfToday, timeAgo,
-} from './lib/helpers';
-import { checkForChanges, notificationsEnabled, setNotificationsEnabled } from './lib/notifications';
+} from './helpers';
+import { checkForChanges, notificationsEnabled, setNotificationsEnabled } from './notifications';
 
 const TABS = [
   ['Schedule', CalendarDays],

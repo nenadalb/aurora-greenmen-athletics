@@ -1,8 +1,10 @@
+import logo from './greenmen-logo.png';
+
 export const DRAGONFLY_BASE = 'https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG';
 export const DRAGONFLY_SCHEDULE = `${DRAGONFLY_BASE}/schedule?team=all&range=season`;
 export const ASSET_BASE = import.meta.env.BASE_URL;
 export const DATA_URL = `${ASSET_BASE}data/data.json`;
-export const LOGO_URL = `${ASSET_BASE}greenmen-logo.png`;
+export const LOGO_URL = logo;
 
 export const REFRESH_INTERVAL_MS = 15 * 60 * 1000;
 

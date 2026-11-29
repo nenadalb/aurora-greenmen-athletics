@@ -14,7 +14,7 @@ const browser=await chromium.launch({headless:true});
 const context=await browser.newContext({viewport:{width:1440,height:1000},userAgent:'Mozilla/5.0 (compatible; AuroraGreenmenAthletics/2.0; public school schedule reader)'});
 const sources=[]; const sports=[]; const notices=[];
 let previous={sports:[]};
-try{previous=JSON.parse(await fs.readFile(new URL('../public/data/data.json',import.meta.url),'utf8'));}catch{}
+try{previous=JSON.parse(await fs.readFile(new URL('./data.json',import.meta.url),'utf8'));}catch{}
 const previousByName=new Map((previous.sports||[]).map(s=>[s.name,s]));
 const failures=[];
 async function readPage(url){
@@ -130,9 +130,7 @@ sources.push({name:'GoFan — Aurora High School',url:'https://gofan.co/school/O
 for(const s of sports){for(const e of s.events){const before=(previous.sports||[]).find(x=>x.name===s.name)?.events?.find(x=>x.id===e.id);if(before&&before.status!==e.status)notices.push({type:'status-change',sport:s.name,eventId:e.id,message:`${s.name}: ${e.opponent||'event'} status changed from ${before.status} to ${e.status}`,date:e.dateLabel});}}
 const health={pagesFailed:failures.length,failures:failures.slice(0,12),sportsWithSchedule:sports.filter(x=>x.events.length).length,sportsWithRoster:sports.filter(x=>x.roster.length).length,sportsWithStaff:sports.filter(x=>x.staff.length).length,totalSports:sports.length};
 const out={updatedAt:new Date().toISOString(),health,source:'DragonFly Athletics (primary); supplemental sources linked for verification',sports,sources,notices,logoPolicy:{primary:'public/greenmen-logo.png',primaryDescription:'Exact image supplied by the user; no generated or substituted school marks.',opponentLogos:'Only exact image assets found in a matching event context on an official source page are retained. Unknown or unverified opponent logos are omitted.',districtLogo:'Not required; user-supplied mascot is the sole Aurora logo.'},refreshNotes:'The scheduled job reads public DragonFly pages and links. Event extraction depends on publicly rendered content. Rosters/staff/results/streams are only marked as populated when a source exposes verifiable records. Missing data remains explicitly missing; no fabricated records or logos are inserted.'};
-await fs.mkdir(new URL('../public/data/',import.meta.url),{recursive:true});
-await fs.mkdir(new URL('../data/',import.meta.url),{recursive:true});
-await fs.writeFile(new URL('../public/data/data.json',import.meta.url),JSON.stringify(out,null,2));
-await fs.writeFile(new URL('../data/source-snapshot.json',import.meta.url),JSON.stringify({updatedAt:out.updatedAt,allSportsText:all.text.slice(0,60000),sports:sports.map(s=>({name:s.name,url:s.links.about,text:s.sourceText}))},null,2));
+await fs.writeFile(new URL('./data.json',import.meta.url),JSON.stringify(out,null,2));
+await fs.writeFile(new URL('./source-snapshot.json',import.meta.url),JSON.stringify({updatedAt:out.updatedAt,allSportsText:all.text.slice(0,60000),sports:sports.map(s=>({name:s.name,url:s.links.about,text:s.sourceText}))},null,2));
 await browser.close();
 console.log(`Refreshed ${sports.length} sports; retained/retrieved ${sports.reduce((n,s)=>n+s.events.length,0)} event records; ${notices.length} status changes.`);
