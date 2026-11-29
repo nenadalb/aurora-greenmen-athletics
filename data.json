@@ -1,189 +1,405 @@
 {
-  "updatedAt": "2026-11-28T15:30:53.782Z",
-  "source": "DragonFly Athletics",
-  "note": "Initial verified public-source snapshot: 2026–27 ice hockey schedule and 2026 football results/staff. Other sports appear in the directory and are populated by the scheduled refresh when public source data can be identified.",
+  "updatedAt": "2026-11-29T00:10:50.399Z",
+  "health": {
+    "pagesFailed": 0,
+    "failures": [],
+    "sportsWithSchedule": 6,
+    "sportsWithRoster": 3,
+    "sportsWithStaff": 11,
+    "totalSports": 20
+  },
+  "source": "DragonFly Athletics (primary); supplemental sources linked for verification",
   "sports": [
     {
       "name": "Baseball",
-      "events": [],
+      "code": "BA",
+      "events": [
+        {
+          "id": "baseball-4-19-kenston",
+          "dateLabel": "Sun, Apr 19, 2026",
+          "time": "5:00pm",
+          "opponent": "Kenston",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "baseball-4-22-bbhhs",
+          "dateLabel": "Wed, Apr 22, 2026",
+          "time": "5:00pm",
+          "opponent": "BBHHS",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/schedule/",
+          "sourceName": "MaxPreps"
+        }
+      ],
       "roster": [],
-      "staff": [],
+      "staff": [
+        {
+          "name": "James Humpal",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Naja Garcia",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "GLENN GALANG",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Head Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BA",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BA",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Baseball",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Baseball",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/staff/"
       },
-      "code": "BA",
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BA",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/baseball/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Retrieved from MaxPreps supplemental schedule",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from MaxPreps"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll teams\nVarsity\nJV\nFreshman\nPrint season\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nBasketball\nGet Hoops Gear\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nSAT\n4/3\n12:00 PM EDT\nBaseball\nVarsity\n@Olmsted Falls\nAway\nOlmsted Falls High School\nScheduled\nWatch\nDirections\nMON\n4/19\n5:00 PM EDT\nBaseball\nVarsity\n@Kenston\nAway\nKenston Varsity Baseball Field\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Boys Basketball",
+      "code": "BB",
       "events": [],
       "roster": [],
-      "staff": [],
-      "code": "BB",
+      "staff": [
+        {
+          "name": "Cody Calhoun",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "AW",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Adam Whitacre",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "School & district staff",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=M",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=M",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Basketball&gender=Boys",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Basketball&gender=Boys",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=M",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-basketball/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from DragonFly"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nFreshman\n7th Grade\n8th Grade\nPrint season\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nSAT\n11/14/26\n10:00 AM EST\nBoys' Basketball\nVarsity\n3 Schools (Expand)\nAurora High School\nScheduled\nWatch\nDirections\nWED\n11/18/26\n5:30 PM EST\nBoys' Basketball\nVarsity\n3 Schools (Expand)\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nFRI\n11/20/26\n6:00 PM EST\nBoys' Basketball\nVarsity\n@Margaretta\nAway\nMargaretta Elementary School\nScheduled\nWatch\nDirections\nTUE\n11/24/26\n5:30 PM EST\nBoys' Basketball\nVarsity\n@Woodridge Local Schools\nAway\nWHS Main Gym\nScheduled\nWatch\nDirections\nFRI\n11/27/26\n11:30 AM EST\nBoys' Basketball\nVarsity\nvs Newton Falls\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n12/1/26\n6:45 PM EST\nBoys' Basketball\nVarsity\n@Orange High School / Brady\nAway\nOrange High School Gym\nScheduled\nWatch\nDirections\nFRI\n12/4/26\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs South\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n12/8/26\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Chagrin Falls Schools\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nFRI\n12/11/26\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Cuyahoga Falls\nAway\nCuyahoga Falls High School\nScheduled\nWatch\nDirections\nTUE\n12/15/26\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Revere\nAway\nRevere Main Gymnasium\nScheduled\nWatch\nDirections\nFRI\n12/18/26\n6:00 PM EST\nBoys' Basketball\nVarsity\n@Kenston\nAway\nKenston Main Gym\nScheduled\nWatch\nDirections\nTUE\n12/22/26\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Firestone\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nMON\n12/28/26\n7:30 PM EST\nBoys' Basketball\nVarsity\n@North Royalton MS/HS\nAway\nMain Gym #1 NRHS (Herman L. Joy Gymnasium)\nScheduled\nWatch\nDirections\nTUE\n1/5/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Nordonia\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nFRI\n1/8/27\n7:45 PM EST\nBoys' Basketball\nVarsity\n@Barberton\nAway\nBarberton HS Main Gym\nScheduled\nWatch\nDirections\nTUE\n1/12/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Copley\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nFRI\n1/15/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Mayfield\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nTUE\n1/19/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Crestwood\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nTHU\n1/21/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Twinsburg\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nTUE\n1/26/27\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Theodore Roosevelt\nAway\nRoosevelt Gym\nScheduled\nWatch\nDirections\nFRI\n1/29/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Revere\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nFRI\n2/5/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Kenston\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n2/9/27\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Nordonia\nAway\nHugh Griffith Memorial Gymnasium\nScheduled\nWatch\nDirections\nFRI\n2/12/27\n7:30 PM EST\nBoys' Basketball\nVarsity\nvs Barberton\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nTUE\n2/16/27\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Copley\nAway\nCopley High School\nScheduled\nWatch\nDirections\nFRI\n2/19/27\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Mayfield\nAway\nMHS-Main Gym\nScheduled\nWatch\nDirections\nFRI\n2/26/27\n7:30 PM EST\nBoys' Basketball\nVarsity\n@Twinsburg\nAway\nTwinsburg High School Gymnasium\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Girls Basketball",
+      "code": "BB",
       "events": [],
       "roster": [],
-      "staff": [],
-      "code": "BB",
+      "staff": [
+        {
+          "name": "Tim Baczkowski",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "EG",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Erika Greenberg",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "JS",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Jenna Schadle",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "School & district staff",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=W",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=W",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Basketball&gender=Girls",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Basketball&gender=Girls",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=BB&team=W",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-basketball/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from DragonFly"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\n7th Grade\n8th Grade\nPrint season\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nTUE\n11/10/26\n6:00 PM EST\nGirls' Basketball\nVarsity\nvs Streetsboro City Schools\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nTUE\n11/10/26\n7:00 PM EST\nGirls' Basketball\nVarsity\nvs Streetsboro City Schools\nAurora High School\nScheduled\nWatch\nDirections\nSAT\n11/14/26\n11:00 AM EST\nGirls' Basketball\nVarsity\n9 Schools (Expand)\nBrecksville-Broadview Heights High School\nScheduled\nWatch\nDirections\nTUE\n11/17/26\n5:30 PM EST\nGirls' Basketball\nVarsity\n3 Schools (Expand)\nCardinal High School\nScheduled\nWatch\nDirections\nSAT\n11/21/26\n12:45 PM EST\nGirls' Basketball\nVarsity\nvs Medina\nFairview High School\nScheduled\nWatch\nDirections\nMON\n11/23/26\n6:00 PM EST\nGirls' Basketball\nVarsity\nvs Tallmadge\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nSUN\n11/29/26\n2:00 PM EST\nGirls' Basketball\nVarsity\nvs John F Kennedy\nHiram College Pool\nScheduled\nWatch\nDirections\nTUE\n12/1/26\n6:45 PM EST\nGirls' Basketball\nVarsity\n@Chagrin Falls Schools\nAway\nQuesinberry Gym\nScheduled\nWatch\nDirections\nSAT\n12/5/26\n1:00 PM EST\nGirls' Basketball\nVarsity\nvs Walsh Jesuit\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n12/9/26\n7:00 PM EST\nGirls' Basketball\nVarsity\n@Mayfield\nAway\nMHS-Main Gym\nScheduled\nWatch\nDirections\nSAT\n12/12/26\n1:00 PM EST\nGirls' Basketball\nVarsity\nvs Twinsburg\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n12/16/26\n7:00 PM EST\nGirls' Basketball\nVarsity\n@Revere\nAway\nRevere Main Gymnasium\nScheduled\nWatch\nDirections\nFRI\n12/18/26\n5:30 PM EST\nGirls' Basketball\nVarsity\n@Kenston\nAway\nKenston Main Gym\nScheduled\nWatch\nDirections\nMON\n12/21/26\n6:30 PM EST\nGirls' Basketball\nVarsity\nvs Crestwood\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nMON\n12/28/26\n5:30 PM EST\nGirls' Basketball\nVarsity\nvs Medina\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n12/30/26\n5:30 PM EST\nGirls' Basketball\nVarsity\n@Solon\nAway\nSolon High School Main Gym\nScheduled\nWatch\nDirections\nWED\n1/6/27\n7:00 PM EST\nGirls' Basketball\nVarsity\nvs Nordonia\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nSAT\n1/9/27\n1:00 PM EST\nGirls' Basketball\nVarsity\n@Barberton\nAway\nBarberton HS Main Gym\nScheduled\nWatch\nDirections\nWED\n1/13/27\n7:00 PM EST\nGirls' Basketball\nVarsity\nvs Copley\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nSAT\n1/16/27\n1:00 PM EST\nGirls' Basketball\nVarsity\n@Highland MS/HS\nAway\nHighland High School\nScheduled\nWatch\nDirections\nSAT\n1/23/27\n1:00 PM EST\nGirls' Basketball\nVarsity\nvs Mayfield\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n1/27/27\n7:00 PM EST\nGirls' Basketball\nVarsity\n@Twinsburg\nAway\nTwinsburg High School Gymnasium\nScheduled\nWatch\nDirections\nSAT\n1/30/27\n1:00 PM EST\nGirls' Basketball\nVarsity\nvs Revere\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n2/3/27\n7:00 PM EST\nGirls' Basketball\nVarsity\nvs Stow-Munroe Falls\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nFRI\n2/5/27\n6:00 PM EST\nGirls' Basketball\nVarsity\nvs Kenston\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n2/10/27\n7:00 PM EST\nGirls' Basketball\nVarsity\n@Nordonia\nAway\nHugh Griffith Memorial Gymnasium\nScheduled\nWatch\nDirections\nSAT\n2/13/27\n1:00 PM EST\nGirls' Basketball\nVarsity\nvs Barberton\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nWED\n2/17/27\n7:00 PM EST\nGirls' Basketball\nVarsity\n@Copley\nAway\nCopley High School\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Cross Country",
-      "events": [],
+      "code": "CC",
+      "events": [
+        {
+          "id": "cross-country-8-29-hoka-night-xc-showcase-meet-location-geneva-oh-meet-details-spire-acade",
+          "dateLabel": "Sat, Aug 29, 2026",
+          "time": "",
+          "opponent": "Hoka Night XC Showcase Meet Location: Geneva, OH Meet Details: @Spire Academy Box Score",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/schedule/",
+          "sourceName": "MaxPreps"
+        }
+      ],
       "roster": [],
       "staff": [],
-      "code": "CC",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=CC",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=CC",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Cross+Country",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Cross+Country",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=CC",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/cross-country/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Retrieved from MaxPreps supplemental schedule",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nMixed\nAll teams\nVarsity\nJV\nMiddle School\n7th/8th\nPrint season\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nBoys' Cross Country · Varsity\nOverall\n-\nGirls' Cross Country · Varsity\nOverall\n-\nMixed Cross Country · Varsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nSAT\n9/5\n9:00 AM EDT\nBoys' Cross Country\nVarsity\nTournament event\n48th Avon Lake Earlybird Cross Country Invitational\n36 Schools (Expand)\nLCCC\nScheduled\nBracket\nWatch\nDirections\nSAT\n9/5\n9:00 AM EDT\nGirls' Cross Country\nVarsity\nTournament event\n48th Avon Lake Earlybird Cross Country Invitational\n34 Schools (Expand)\nLCCC\nScheduled\nBracket\nWatch\nDirections\nWED\n9/9\n5:00 PM EDT\nMixed Cross Country\nVarsity\n11 Schools (Expand)\nKenston Cross Country Trails\nScheduled\nWatch\nDirections\nSAT\n9/12\n8:00 AM EDT\nMixed Cross Country\nVarsity\n50 Schools (Expand)\nWalsh Jesuit High School\nScheduled\nWatch\nDirections\nSAT\n9/19\n9:00 AM EDT\nMixed Cross Country\nVarsity\nTournament event\n41st Annual Boardman Spartan XC Invitational\n128 Schools (Expand)\nBoardman High School\nScheduled\nWatch\nDirections\nSAT\n9/26\n9:00 AM EDT\nMixed Cross Country\nVarsity\n26 Schools (Expand)\nSilvercreek Cross Country Trails\nScheduled\nWatch\nDirections\nSAT\n10/10\n9:00 AM EDT\nMixed Cross Country\nVarsity\n15 Schools (Expand)\nSilver Springs Park\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Football",
+      "code": "FB",
       "events": [
         {
-          "id": "football-1",
-          "dateLabel": "Fri Aug 21, 2026",
-          "time": "7:00 PM",
+          "id": "football-8-21-stow-munroe-falls",
+          "dateLabel": "Fri, Aug 21, 2026",
+          "time": "7:00pm",
           "opponent": "Stow-Munroe Falls",
           "home": true,
-          "venue": "Aurora High School",
+          "venue": "",
           "status": "Final",
           "result": "W 36-34",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "football-2",
-          "dateLabel": "Fri Aug 28, 2026",
-          "time": "7:00 PM",
+          "id": "football-8-28-riverside",
+          "dateLabel": "Fri, Aug 28, 2026",
+          "time": "7:30pm",
           "opponent": "Riverside",
           "home": false,
-          "venue": "Riverside",
+          "venue": "",
           "status": "Final",
-          "result": "L 13-40",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Riverside%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "result": "L 40-13",
+          "directionsUrl": "",
+          "streamUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "football-3",
-          "dateLabel": "Fri Sep 4, 2026",
-          "time": "7:00 PM",
+          "id": "football-9-4-tallmadge",
+          "dateLabel": "Fri, Sep 4, 2026",
+          "time": "7:00pm",
           "opponent": "Tallmadge",
           "home": true,
-          "venue": "Aurora High School",
+          "venue": "",
           "status": "Final",
-          "result": "L 14-24",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "result": "L 24-14",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "football-4",
-          "dateLabel": "Thu Sep 10, 2026",
-          "time": "7:00 PM",
-          "opponent": "Mayfield",
+          "id": "football-9-10-mayfield",
+          "dateLabel": "Thu, Sep 10, 2026",
+          "time": "7:00pm",
+          "opponent": "Mayfield*",
           "home": false,
-          "venue": "Mayfield",
+          "venue": "",
           "status": "Final",
-          "result": "L 0-40",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Mayfield%2C%20Ohio",
+          "result": "L 40-0",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "football-5",
-          "dateLabel": "Fri Sep 18, 2026",
-          "time": "7:00 PM",
-          "opponent": "Twinsburg",
+          "id": "football-9-18-twinsburg",
+          "dateLabel": "Fri, Sep 18, 2026",
+          "time": "7:00pm",
+          "opponent": "Twinsburg*",
           "home": true,
-          "venue": "Aurora High School",
+          "venue": "",
           "status": "Final",
           "result": "W 28-7",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "football-6",
-          "dateLabel": "Fri Sep 25, 2026",
-          "time": "7:00 PM",
-          "opponent": "Revere",
+          "id": "football-9-25-revere",
+          "dateLabel": "Fri, Sep 25, 2026",
+          "time": "7:00pm",
+          "opponent": "Revere*",
           "home": false,
-          "venue": "Revere",
+          "venue": "",
           "status": "Final",
-          "result": "L 14-24",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Revere%2C%20Ohio",
+          "result": "L 24-14",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "football-7",
-          "dateLabel": "Fri Oct 2, 2026",
-          "time": "7:00 PM",
-          "opponent": "Kenston",
+          "id": "football-10-2-kenston",
+          "dateLabel": "Fri, Oct 2, 2026",
+          "time": "7:00pm",
+          "opponent": "Kenston*",
           "home": false,
-          "venue": "Kenston",
+          "venue": "",
           "status": "Final",
-          "result": "L 8-21",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Kenston%2C%20Ohio",
+          "result": "L 21-8",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "football-10-9-bbhhs",
+          "dateLabel": "Fri, Oct 9, 2026",
+          "time": "7:00pm",
+          "opponent": "BBHHS*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 27-21",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "football-10-16-barberton",
+          "dateLabel": "Fri, Oct 16, 2026",
+          "time": "7:00pm",
+          "opponent": "Barberton*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 40-18",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "football-10-23-copley",
+          "dateLabel": "Fri, Oct 23, 2026",
+          "time": "7:00pm",
+          "opponent": "Copley*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 28-24",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
           "id": "football-8",
@@ -197,35 +413,175 @@
           "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
           "streamUrl": "",
           "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
-        },
-        {
-          "id": "football-9",
-          "dateLabel": "Fri Oct 16, 2026",
-          "time": "7:00 PM",
-          "opponent": "Barberton",
-          "home": false,
-          "venue": "Barberton",
-          "status": "Final",
-          "result": "W 40-18",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Barberton%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
-        },
-        {
-          "id": "football-10",
-          "dateLabel": "Fri Oct 23, 2026",
-          "time": "7:00 PM",
-          "opponent": "Copley",
-          "home": true,
-          "venue": "Aurora High School",
-          "status": "Final",
-          "result": "W 28-24",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Aurora%20High%20School%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/"
         }
       ],
-      "roster": [],
+      "roster": [
+        {
+          "number": "2",
+          "name": "Carter Romancak",
+          "position": ""
+        },
+        {
+          "number": "3",
+          "name": "Luke Hilditch\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "5",
+          "name": "Luke McGovern\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "9",
+          "name": "Ryan Ziegler\nClaimed profile",
+          "position": "QB"
+        },
+        {
+          "number": "11",
+          "name": "Jack Rachel",
+          "position": ""
+        },
+        {
+          "number": "11",
+          "name": "Mathew Huth",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Marc McGovern\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "14",
+          "name": "Chase Peterson",
+          "position": ""
+        },
+        {
+          "number": "15",
+          "name": "Graham Walton\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "18",
+          "name": "Ethan Reed\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "18",
+          "name": "Kameron Bradley",
+          "position": ""
+        },
+        {
+          "number": "20",
+          "name": "Tommy Stenger",
+          "position": ""
+        },
+        {
+          "number": "21",
+          "name": "Dominic Grasso",
+          "position": ""
+        },
+        {
+          "number": "23",
+          "name": "Aidan Samelko",
+          "position": ""
+        },
+        {
+          "number": "27",
+          "name": "Carter Fitzgerald\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "41",
+          "name": "Jayden Orr",
+          "position": ""
+        },
+        {
+          "number": "50",
+          "name": "Colton Griffis",
+          "position": ""
+        },
+        {
+          "number": "52",
+          "name": "Luca Fontana\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "53",
+          "name": "Jacob Miller",
+          "position": "C"
+        },
+        {
+          "number": "59",
+          "name": "Luke Iwan",
+          "position": ""
+        },
+        {
+          "number": "60",
+          "name": "Tyler Stofcho\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "66",
+          "name": "Tyler Smalheer",
+          "position": ""
+        },
+        {
+          "number": "68",
+          "name": "Tristan Hill",
+          "position": ""
+        },
+        {
+          "number": "71",
+          "name": "Xander Carr\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "72",
+          "name": "Michel Brcklmeier",
+          "position": ""
+        },
+        {
+          "number": "73",
+          "name": "Augustino Delrosa",
+          "position": ""
+        },
+        {
+          "number": "74",
+          "name": "Dylan Simerton",
+          "position": ""
+        },
+        {
+          "number": "75",
+          "name": "Chase Levick",
+          "position": ""
+        },
+        {
+          "number": "77",
+          "name": "Jacoby Schadle",
+          "position": ""
+        },
+        {
+          "number": "78",
+          "name": "Charlie Treccia",
+          "position": ""
+        },
+        {
+          "number": "81",
+          "name": "Adin Bernat",
+          "position": ""
+        },
+        {
+          "number": "87",
+          "name": "Drew Scott\nClaimed profile",
+          "position": "TE"
+        },
+        {
+          "number": "88",
+          "name": "Parker Abbuhl\nClaimed profile",
+          "position": ""
+        }
+      ],
       "staff": [
         {
           "name": "Bob Mihalik",
@@ -233,635 +589,1563 @@
         },
         {
           "name": "Laurie Berger",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Roster last updated on Aug 13, 2026 @ 6:58pm (GMT)",
           "role": "Assistant Coach"
         }
       ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=FB",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/staff/",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/roster/",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=FB",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Football",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Football",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/staff/"
       },
-      "code": "FB",
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=FB",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/football/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Existing source snapshot; refresh for latest",
-        "roster": "Not yet retrieved",
-        "staff": "Existing source snapshot"
-      }
+        "schedule": "Retrieved from MaxPreps supplemental schedule",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from MaxPreps"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll teams\nVarsity\nJV\nFreshman\n7th Grade\n8th Grade\nPrint season\nShow All Records\nVarsity\nOverall\n1 - 2\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nSAT\n8/8\n10:00 AM EDT\nFootball\nVarsity\nvs South\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n8/13\n6:00 PM EDT\nFootball\nVarsity\n@Lake Catholic\nAway\nLake Catholic High School\nScheduled\nWatch\nDirections\nFRI\n8/21\n7:00 PM EDT\nFootball\nVarsity\nvs Stow-Munroe Falls\nVeterans Stadium\n36–34\nGREENMEN WIN\nDirections\nFRI\n8/28\n7:30 PM EDT\nFootball\nVarsity\n@Riverside Jr/Sr\nAway\nRiverside Stadium\n13–40\nLOSS\nDirections\nFRI\n9/4\n7:00 PM EDT\nFootball\nVarsity\nvs Tallmadge\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n9/10\n7:00 PM EDT\nFootball\nVarsity\n@Mayfield\nAway\nWildcat Stadium\n0–40\nLOSS\nDirections\nFRI\n9/18\n7:00 PM EDT\nFootball\nVarsity\nvs Twinsburg\nVeterans Stadium\nScheduled\nWatch\nDirections\nFRI\n9/25\n7:00 PM EDT\nFootball\nVarsity\n@Revere\nAway\nJoe Pappano Stadium\nScheduled\nWatch\nDirections\nFRI\n10/2\n7:00 PM EDT\nFootball\nVarsity\n@Kenston\nAway\nKenston Bomber Stadium\nScheduled\nWatch\nDirections\nFRI\n10/9\n7:00 PM EDT\nFootball\nVarsity\nvs Brecksville-Broadview Heights\nVeterans Stadium\nScheduled\nWatch\nDirections\nFRI\n10/16\n7:00 PM EDT\nFootball\nVarsity\n@Barberton\nAway\nSharkey Stadium\nScheduled\nWatch\nDirections\nFRI\n10/23\n7:00 PM EDT\nFootball\nVarsity\nvs Copley\nVeterans Stadium\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Boys Golf",
+      "code": "GO",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "GO",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=M",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=M",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Golf&gender=Boys",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Golf&gender=Boys",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=M",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-golf/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nMixed\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nMON\n8/3\n9:00 AM EDT\nBoys' Golf\nVarsity\n18 Schools (Expand)\nChippewa Golf Course\nScheduled\nWatch\nDirections\nTUE\n8/4\n8:30 AM EDT\nBoys' Golf\nVarsity\n16 Schools (Expand)\nGoodpark Golf Course\nScheduled\nWatch\nDirections\nTHU\n8/6\n8:00 AM EDT\nBoys' Golf\nVarsity\n21 Schools (Expand)\nPunderson Golf Course\nScheduled\nWatch\nDirections\nMON\n8/10\n10:00 AM EDT\nBoys' Golf\nVarsity\n21 Schools (Expand)\nCountry Club of Hudson\nScheduled\nWatch\nDirections\nTUE\n8/11\n8:00 AM EDT\nBoys' Golf\nVarsity\n10 Schools (Expand)\nMill Creek Golf Course\nCancelled\nDirections\nTUE\n8/11\n9:00 AM EDT\nBoys' Golf\nVarsity\nTournament event\nNordonia Classic\n18 Schools (Expand)\nEllsworth Meadows G.C.\nScheduled\nBracket\nWatch\nDirections\nExpand tournament list (1 game)\nMON\n8/31\n8:00 AM EDT\nBoys' Golf\nVarsity\n16 Schools (Expand)\nSeneca Golf Course\nScheduled\nWatch\nDirections\nTUE\n9/8\n8:00 AM EDT\nBoys' Golf\nVarsity\n10 Schools (Expand)\nRaccoon Hill Golf Club\nScheduled\nWatch\nDirections\nTUE\n9/8\n12:00 PM EDT\nBoys' Golf\nVarsity\n12 Schools (Expand)\nWestwood Country Club\nScheduled\nWatch\nDirections\nMON\n9/14\n8:30 AM EDT\nBoys' Golf\nVarsity\n21 Schools (Expand)\nSilver Lake Country Club\nScheduled\nWatch\nDirections\nDiscover more\nUpskill Teams\nTrain Managers\ngame\nTry New Games\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nTUE\n9/15\n8:30 AM EDT\nBoys' Golf\nVarsity\n16 Schools (Expand)\nWindmill Lakes Golf Course\nScheduled\nWatch\nDirections\nWED\n9/16\nTime TBD\nBoys' Golf\nVarsity\nvs Streetsboro City Schools\nBarrington Golf Club\nScheduled\nWatch\nDirections\nSUN\n9/20\n2:00 PM EDT\nBoys' Golf\nVarsity\n9 Schools (Expand)\nBarrington Golf Club\nScheduled\nWatch\nDirections\nTUE\n9/22\n8:30 AM EDT\nBoys' Golf\nVarsity\n13 Schools (Expand)\nWindmill Lakes Golf Club\nCancelled\nDirections\nTHU\n9/24\n9:00 AM EDT\nBoys' Golf\nVarsity\n16 Schools (Expand)\nPine Hills GC\nScheduled\nWatch\nDirections\nSUN\n9/27\n1:30 PM EDT\nBoys' Golf\nVarsity\n16 Schools (Expand)\nFirestone Country Club-West Course-Fazio\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Girls Golf",
+      "code": "GO",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "GO",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=W",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=W",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Golf&gender=Girls",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Golf&gender=Girls",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GO&team=W",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-golf/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nMixed\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nUpskill Teams\nTrain Managers\nTry New Games\ngame\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nShow All Records\nVarsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nTHU\n7/30\n8:00 AM EDT\nGirls' Golf\nVarsity\n11 Schools (Expand)\nTanglewood Golf Course\nScheduled\nWatch\nDirections\nSAT\n8/1\n1:30 PM EDT\nGirls' Golf\nVarsity\n12 Schools (Expand)\nThe Fairways at Twin Lakes\nScheduled\nWatch\nDirections\nMON\n8/3\n8:30 AM EDT\nGirls' Golf\nVarsity\n19 Schools (Expand)\nLake Forest Country Club\nScheduled\nWatch\nDirections\nTHU\n8/6\n10:30 AM EDT\nGirls' Golf\nVarsity\n16 Schools (Expand)\nJE Good Park Golf Course\nScheduled\nWatch\nDirections\nMON\n8/10\n8:00 AM EDT\nGirls' Golf\nVarsity\n18 Schools (Expand)\nFox Den Golf Course\nScheduled\nWatch\nDirections\nTUE\n8/11\n9:00 AM EDT\nGirls' Golf\nVarsity\n27 Schools (Expand)\nRidgewood Golf Course\nScheduled\nWatch\nDirections\nTHU\n8/13\n8:30 AM EDT\nGirls' Golf\nVarsity\n17 Schools (Expand)\nGrantwood Golf Course\nScheduled\nWatch\nDirections\nFRI\n8/14\n8:00 AM EDT\nGirls' Golf\nVarsity\n16 Schools (Expand)\nFox Den Golf Course\nScheduled\nWatch\nDirections\nMON\n8/24\n1:00 PM EDT\nGirls' Golf\nVarsity\nTournament event\nWalsh Jesuit Women's Golf Invitational\n8 Schools (Expand)\nCountry Club of Hudson\nCancelled\nBracket\nDirections\nExpand tournament list (1 game)\nMON\n8/24\n1:00 PM EDT\nGirls' Golf\nVarsity\n20 Schools (Expand)\nCountry Club of Hudson\nScheduled\nWatch\nDirections\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nBasketball\nGet Hoops Gear\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nMON\n8/31\n1:30 PM EDT\nGirls' Golf\nVarsity\n16 Schools (Expand)\nSeneca Golf Course\nScheduled\nWatch\nDirections\nTUE\n9/8\n8:00 AM EDT\nGirls' Golf\nVarsity\n11 Schools (Expand)\nRaccoon Hill Golf Club\nScheduled\nWatch\nDirections\nWED\n9/16\n3:15 PM EDT\nGirls' Golf\nVarsity\n4 Schools (Expand)\nBriarwood G.C\nScheduled\nWatch\nDirections\nTHU\n9/17\n3:45 PM EDT\nGirls' Golf\nVarsity\n@Brecksville-Broadview Heights\nAway\nSeneca Golf Course\nScheduled\nWatch\nDirections\nTHU\n9/17\n4:00 PM EDT\nGirls' Golf\nVarsity\n@Notre Dame-Cathedral Latin School\nAway\nTanglewood Golf Course\nScheduled\nWatch\nDirections\nWED\n9/23\n9:00 AM EDT\nGirls' Golf\nVarsity\n16 Schools (Expand)\nTanglewood Golf Course\nScheduled\nWatch\nDirections\nMON\n9/28\n2:40 PM EDT\nGirls' Golf\nVarsity\n@Hudson\nAway\nEllsworth Meadows Golf Club\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Gymnastics",
+      "code": "GY",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "GY",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GY",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GY",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Gymnastics",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Gymnastics",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=GY",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/gymnastics/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nGirls\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nFind Schools\nGet Sports Gear\nsports\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nWED\n2/10\n4:30 PM EST\nGirls' Gymnastics\nVarsity\nvs Brecksville-Broadview Heights\nChalk It Up Gymnastics\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Ice Hockey",
+      "code": "IH",
       "events": [
         {
-          "id": "ice-hockey-1",
-          "dateLabel": "Fri Oct 30, 2026",
-          "time": "7:40 PM",
-          "opponent": "Kenston",
-          "home": false,
-          "venue": "The Pond",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
-        },
-        {
-          "id": "ice-hockey-2",
-          "dateLabel": "Fri Nov 6, 2026",
-          "time": "4:30 PM",
-          "opponent": "Orange High School / Brady Middle School",
-          "home": true,
-          "venue": "The Pond",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
-        },
-        {
-          "id": "ice-hockey-3",
-          "dateLabel": "Sat Nov 7, 2026",
-          "time": "7:50 PM",
-          "opponent": "Chagrin Falls Schools",
-          "home": true,
-          "venue": "The Pond Ice Arena",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
-        },
-        {
-          "id": "ice-hockey-4",
-          "dateLabel": "Tue Nov 10, 2026",
-          "time": "8:40 PM",
-          "opponent": "Solon",
-          "home": false,
-          "venue": "Gilmour Academy",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Gilmour%20Academy%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
-        },
-        {
-          "id": "ice-hockey-5",
-          "dateLabel": "Fri Nov 13, 2026",
-          "time": "7:30 PM",
+          "id": "ice-hockey-11-13-cleveland-heights",
+          "dateLabel": "Fri, Nov 13, 2026",
+          "time": "7:30pm",
           "opponent": "Cleveland Heights",
           "home": false,
-          "venue": "Cleveland Heights Pavilion Ice Rink",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Cleveland%20Heights%20Pavilion%20Ice%20Rink%2C%20Ohio",
+          "venue": "",
+          "status": "Final",
+          "result": "W 8-2",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-6",
-          "dateLabel": "Sun Nov 15, 2026",
-          "time": "3:50 PM",
-          "opponent": "Chagrin Falls Schools",
-          "home": false,
-          "venue": "The Pond",
-          "status": "Cancelled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
-          "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
-        },
-        {
-          "id": "ice-hockey-7",
-          "dateLabel": "Sat Nov 21, 2026",
-          "time": "3:30 PM",
+          "id": "ice-hockey-11-21-mayfield",
+          "dateLabel": "Sat, Nov 21, 2026",
+          "time": "3:30pm",
           "opponent": "Mayfield",
           "home": false,
-          "venue": "Gilmour Academy Ice Arena Rink #1",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Gilmour%20Academy%20Ice%20Arena%20Rink%20%231%2C%20Ohio",
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-8",
-          "dateLabel": "Sun Nov 22, 2026",
-          "time": "1:40 PM",
+          "id": "ice-hockey-11-22-stow-munroe-falls",
+          "dateLabel": "Sun, Nov 22, 2026",
+          "time": "1:40pm",
           "opponent": "Stow-Munroe Falls",
           "home": true,
-          "venue": "The Pond Ice Arena",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "venue": "",
+          "status": "Final",
+          "result": "W 8-2",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-9",
-          "dateLabel": "Fri Nov 27, 2026",
-          "time": "12:00 PM",
-          "opponent": "Nordonia Thanksgiving Tourney",
+          "id": "ice-hockey-11-27-solon",
+          "dateLabel": "Fri, Nov 27, 2026",
+          "time": "12:00pm",
+          "opponent": "Solon***",
           "home": true,
-          "venue": "Gilmour Academy Ice Arena",
-          "status": "Scheduled",
-          "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Gilmour%20Academy%20Ice%20Arena%2C%20Ohio",
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-10",
-          "dateLabel": "Fri Dec 4, 2026",
-          "time": "5:10 PM",
+          "id": "ice-hockey-11-28-midview",
+          "dateLabel": "Sat, Nov 28, 2026",
+          "time": "12:10pm",
+          "opponent": "Midview***",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 8-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "ice-hockey-11-29-midview",
+          "dateLabel": "Sun, Nov 29, 2026",
+          "time": "1:10pm",
+          "opponent": "Midview***",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "ice-hockey-12-4-solon",
+          "dateLabel": "Fri, Dec 4, 2026",
+          "time": "5:10pm",
           "opponent": "Solon",
           "home": true,
-          "venue": "The Pond Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-11",
-          "dateLabel": "Sun Dec 6, 2026",
-          "time": "3:00 PM",
+          "id": "ice-hockey-12-6-strongsville",
+          "dateLabel": "Sun, Dec 6, 2026",
+          "time": "3:00pm",
           "opponent": "Strongsville",
           "home": false,
-          "venue": "BAM Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=BAM%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-12",
-          "dateLabel": "Fri Dec 11, 2026",
-          "time": "4:10 PM",
+          "id": "ice-hockey-12-11-kenston",
+          "dateLabel": "Fri, Dec 11, 2026",
+          "time": "4:10pm",
           "opponent": "Kenston",
           "home": true,
-          "venue": "The Pond Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-13",
-          "dateLabel": "Sat Dec 19, 2026",
-          "time": "6:40 PM",
+          "id": "ice-hockey-12-19-cleveland-heights",
+          "dateLabel": "Sat, Dec 19, 2026",
+          "time": "6:40pm",
           "opponent": "Cleveland Heights",
           "home": true,
-          "venue": "The Pond Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-14",
-          "dateLabel": "Sat Jan 2, 2027",
-          "time": "8:50 PM",
-          "opponent": "Canfield",
+          "id": "ice-hockey-12-26-tba-opponent",
+          "dateLabel": "Sat, Dec 26, 2026",
+          "time": "",
+          "opponent": "TBA Opponent***",
           "home": true,
-          "venue": "The Pond Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-15",
-          "dateLabel": "Sun Jan 10, 2027",
-          "time": "5:00 PM",
-          "opponent": "Canfield",
+          "id": "ice-hockey-12-27-tba-opponent",
+          "dateLabel": "Sun, Dec 27, 2026",
+          "time": "",
+          "opponent": "TBA Opponent***",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "ice-hockey-12-28-tba-opponent",
+          "dateLabel": "Mon, Dec 28, 2026",
+          "time": "",
+          "opponent": "TBA Opponent***",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "ice-hockey-12-29-olmsted-falls",
+          "dateLabel": "Tue, Dec 29, 2026",
+          "time": "3:00pm",
+          "opponent": "Olmsted Falls***",
           "home": false,
-          "venue": "Covelli Center",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Covelli%20Center%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-16",
-          "dateLabel": "Sat Jan 16, 2027",
-          "time": "5:30 PM",
-          "opponent": "Cuyahoga Valley Christian Academy",
+          "id": "ice-hockey-1-2-canfield",
+          "dateLabel": "Fri, Jan 2, 2026",
+          "time": "8:50pm",
+          "opponent": "Canfield*",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "ice-hockey-1-10-canfield",
+          "dateLabel": "Sat, Jan 10, 2026",
+          "time": "5:00pm",
+          "opponent": "Canfield*",
           "home": false,
-          "venue": "Dan Kostel Recreation Center",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Dan%20Kostel%20Recreation%20Center%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-17",
-          "dateLabel": "Sun Jan 17, 2027",
-          "time": "3:50 PM",
-          "opponent": "Orange High School / Brady Middle School",
+          "id": "ice-hockey-1-16-cvca",
+          "dateLabel": "Fri, Jan 16, 2026",
+          "time": "5:30pm",
+          "opponent": "CVCA",
           "home": false,
-          "venue": "The Pond",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-18",
-          "dateLabel": "Sat Jan 23, 2027",
-          "time": "5:15 PM",
+          "id": "ice-hockey-1-17-orange",
+          "dateLabel": "Sat, Jan 17, 2026",
+          "time": "3:50pm",
+          "opponent": "Orange",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "ice-hockey-1-23-stow-munroe-falls",
+          "dateLabel": "Fri, Jan 23, 2026",
+          "time": "5:15pm",
           "opponent": "Stow-Munroe Falls",
           "home": false,
-          "venue": "Kent State Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Kent%20State%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-19",
-          "dateLabel": "Sun Jan 24, 2027",
-          "time": "3:50 PM",
+          "id": "ice-hockey-1-24-mayfield",
+          "dateLabel": "Sat, Jan 24, 2026",
+          "time": "3:50pm",
           "opponent": "Mayfield",
           "home": true,
-          "venue": "The Pond Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         },
         {
-          "id": "ice-hockey-20",
-          "dateLabel": "Sat Jan 30, 2027",
-          "time": "6:40 PM",
+          "id": "ice-hockey-1-30-normandy",
+          "dateLabel": "Fri, Jan 30, 2026",
+          "time": "6:40pm",
           "opponent": "Normandy",
           "home": true,
-          "venue": "The Pond Ice Arena",
+          "venue": "",
           "status": "Scheduled",
           "result": "",
-          "directionsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Pond%20Ice%20Arena%2C%20Ohio",
+          "directionsUrl": "",
           "streamUrl": "",
-          "sourceUrl": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH"
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
+          "sourceName": "MaxPreps"
         }
       ],
-      "roster": [],
-      "staff": [],
+      "roster": [
+        {
+          "number": "3",
+          "name": "Jonathan Janzig\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "5",
+          "name": "Kellen Walter\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "6",
+          "name": "Ian Gable\nClaimed profile",
+          "position": "D"
+        },
+        {
+          "number": "10",
+          "name": "Mason Daras",
+          "position": ""
+        },
+        {
+          "number": "11",
+          "name": "Kale Hajek",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Jared Janzig\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "13",
+          "name": "Molly Adams\nClaimed profile",
+          "position": "D"
+        },
+        {
+          "number": "14",
+          "name": "Efrain Rojas",
+          "position": ""
+        },
+        {
+          "number": "16",
+          "name": "Max Schechterman\nClaimed profile",
+          "position": "D"
+        },
+        {
+          "number": "17",
+          "name": "Landon SImmerman\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "19",
+          "name": "Zachary Popson",
+          "position": "D"
+        },
+        {
+          "number": "20",
+          "name": "Robert Zamary",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Skylar Johnson",
+          "position": ""
+        },
+        {
+          "number": "24",
+          "name": "Colton Kukarola",
+          "position": ""
+        },
+        {
+          "number": "27",
+          "name": "Ben Atkins",
+          "position": ""
+        },
+        {
+          "number": "29",
+          "name": "Kash Kestner",
+          "position": "G"
+        }
+      ],
+      "staff": [
+        {
+          "name": "Greg Robbins",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Drew Troy",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Jeffrey Janzig",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Roster last updated on Nov 23, 2026 @ 2:49am (GMT)",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Ice+Hockey",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Ice+Hockey",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/staff/"
       },
-      "code": "IH",
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=IH",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/ice-hockey/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Existing source snapshot; refresh for latest",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Retrieved from MaxPreps supplemental schedule",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from MaxPreps"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nShow All Records\nBoys' Ice Hockey · Varsity\nOverall\n0 - 0\nGirls' Ice Hockey · Varsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nFRI\n10/30/26\n7:40 PM EDT\nBoys' Ice Hockey\nVarsity\n@Kenston\nAway\nThe Pond\nScheduled\nWatch\nDirections\nFRI\n11/6/26\n4:30 PM EST\nBoys' Ice Hockey\nVarsity\nvs Orange High School / Brady\nThe Pond\nScheduled\nWatch\nDirections\nSAT\n11/7/26\n7:50 PM EST\nBoys' Ice Hockey\nVarsity\nvs Chagrin Falls Schools\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nTUE\n11/10/26\n8:40 PM EST\nBoys' Ice Hockey\nVarsity\n@Solon\nAway\nGilmour Academy\nScheduled\nWatch\nDirections\nFRI\n11/13/26\n7:30 PM EST\nBoys' Ice Hockey\nVarsity\n@Cleveland Heights\nAway\nCleveland Heights Pavilion Ice Rink\nScheduled\nWatch\nDirections\nSUN\n11/15/26\n3:50 PM EST\nBoys' Ice Hockey\nVarsity\n@Chagrin Falls Schools\nAway\nThe Pond\nCancelled\nDirections\nSAT\n11/21/26\n3:30 PM EST\nBoys' Ice Hockey\nVarsity\n@Mayfield\nAway\nGilmour Academy Ice Arena Rink #1\nScheduled\nWatch\nDirections\nSUN\n11/22/26\n1:40 PM EST\nBoys' Ice Hockey\nVarsity\nvs Stow-Munroe Falls\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nFRI\n11/27/26\n12:00 PM EST\nBoys' Ice Hockey\nVarsity\nTournament event\nNordonia Thanksgiving Tourney\n7 Schools (Expand)\nGilmour Academy Ice Arena\nScheduled\nWatch\nDirections\nExpand tournament list (3 games)\nFRI\n12/4/26\n5:10 PM EST\nBoys' Ice Hockey\nVarsity\nvs Solon\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nDiscover more\nFind Schools\nGet Sports Gear\nsports\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nSUN\n12/6/26\n3:00 PM EST\nBoys' Ice Hockey\nVarsity\n@Strongsville\nAway\nBAM Arena\nScheduled\nWatch\nDirections\nFRI\n12/11/26\n4:10 PM EST\nBoys' Ice Hockey\nVarsity\nvs Kenston\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nSAT\n12/19/26\n6:40 PM EST\nBoys' Ice Hockey\nVarsity\nvs Cleveland Heights\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nTUE\n12/29/26\n3:00 PM EST\nBoys' Ice Hockey\nVarsity\n@Olmsted Falls\nAway\nKent State Ice Arena\nScheduled\nWatch\nDirections\nWED\n12/30/26\n7:30 AM EST\nBoys' Ice Hockey\nVarsity\n@Saint Ignatius\nAway\nKent State Ice Arena\nScheduled\nWatch\nDirections\nWED\n12/30/26\n7:05 PM EST\nBoys' Ice Hockey\nVarsity\nIH\nvs Kent State Ice Arena\nKent State Ice Arena\nScheduled\nWatch\nDirections\nSAT\n1/2/27\n8:50 PM EST\nBoys' Ice Hockey\nVarsity\nvs Canfield\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nSUN\n1/10/27\n5:00 PM EST\nBoys' Ice Hockey\nVarsity\n@Canfield\nAway\nCovelli Center\nScheduled\nWatch\nDirections\nSAT\n1/16/27\n5:30 PM EST\nBoys' Ice Hockey\nVarsity\n@Cuyahoga Valley Christian Academy\nAway\nDan Kostel Recreation Center\nScheduled\nWatch\nDirections\nSUN\n1/17/27\n3:50 PM EST\nBoys' Ice Hockey\nVarsity\n@Orange High School / Brady\nAway\nThe Pond\nScheduled\nWatch\nDirections\nDiscover more\nUpskill Teams\nTrain Managers\ngame\nTry New Games\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nSAT\n1/23/27\n5:15 PM EST\nBoys' Ice Hockey\nVarsity\n@Stow-Munroe Falls\nAway\nKent State Ice Arena\nScheduled\nWatch\nDirections\nSUN\n1/24/27\n3:50 PM EST\nBoys' Ice Hockey\nVarsity\nvs Mayfield\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nSAT\n1/30/27\n6:40 PM EST\nBoys' Ice Hockey\nVarsity\nvs Normandy\nThe Pond Ice Arena\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Boys Lacrosse",
+      "code": "LA",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "LA",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=M",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=M",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Lacrosse&gender=Boys",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Lacrosse&gender=Boys",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=M",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-lacrosse/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nTUE\n4/6\n7:30 PM EDT\nBoys' Lacrosse\nVarsity\n@Kenston\nAway\nKenston Bomber Stadium\nCancelled\nDirections\nMON\n4/12\n7:00 PM EDT\nBoys' Lacrosse\nVarsity\n@Southeast Local Schools\nAway\nSoutheast High School\nScheduled\nWatch\nDirections\nTHU\n5/6\n6:30 PM EDT\nBoys' Lacrosse\nVarsity\n@Cardinal Mooney\nAway\nCardinal Mooney High School\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Girls Lacrosse",
+      "code": "LA",
       "events": [],
       "roster": [],
-      "staff": [],
-      "code": "LA",
+      "staff": [
+        {
+          "name": "Megan Kozar",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "School & district staff",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=W",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=W",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Lacrosse&gender=Girls",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Lacrosse&gender=Girls",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=LA&team=W",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-lacrosse/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from DragonFly"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nTUE\n3/16\n7:00 PM EDT\nGirls' Lacrosse\nVarsity\n@Solon\nAway\nSolon High School Stewart Field\nScheduled\nWatch\nDirections\nTUE\n4/6\n7:00 PM EDT\nGirls' Lacrosse\nVarsity\n@Kenston\nAway\nKenston High School\nScheduled\nWatch\nDirections\nMON\n5/10\n7:00 PM EDT\nGirls' Lacrosse\nVarsity\n@Boardman\nAway\nFootball Stadium\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Boys Soccer",
+      "code": "SO",
       "events": [],
       "roster": [],
-      "staff": [],
-      "code": "SO",
+      "staff": [
+        {
+          "name": "Louis Kastelic",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "School & district staff",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=M",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=M",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Soccer&gender=Boys",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Soccer&gender=Boys",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=M",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-soccer/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from DragonFly"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n3 - 2\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nWED\n7/15\n6:30 PM EDT\nBoys' Soccer\nVarsity\nvs Kenston\nVeterans Stadium\nCancelled\nDirections\nWED\n7/15\n7:10 PM EDT\nBoys' Soccer\nVarsity\nvs Kenston\nVeterans Stadium\nCancelled\nDirections\nWED\n7/15\n7:30 PM EDT\nBoys' Soccer\nVarsity\nvs TBD\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n7/23\n6:30 PM EDT\nBoys' Soccer\nVarsity\nvs Notre Dame-Cathedral Latin School\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n7/23\n7:10 PM EDT\nBoys' Soccer\nVarsity\nvs Notre Dame-Cathedral Latin School\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n7/23\n7:40 PM EDT\nBoys' Soccer\nVarsity\nvs Notre Dame-Cathedral Latin School\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n7/28\n5:30 PM EDT\nBoys' Soccer\nVarsity\nvs Howland\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n7/28\n7:15 PM EDT\nBoys' Soccer\nVarsity\nvs Howland\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n8/6\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Notre Dame-Cathedral Latin School\nVeterans Stadium\nScheduled\nWatch\nDirections\nSAT\n8/8\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Medina\nVeterans Stadium\nScheduled\nWatch\nDirections\nDiscover more\nUpskill Teams\nTrain Managers\nTry New Games\ngame\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nTHU\n8/13\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Canfield\nVeterans Stadium\nScheduled\nWatch\nDirections\nSAT\n8/15\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Cuyahoga Valley Christian Academy\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n8/18\n8:00 PM EDT\nBoys' Soccer\nVarsity\n@Strongsville\nAway\nFoltz Soccer Complex #7 Varsity Field\nScheduled\nWatch\nDirections\nSAT\n8/22\n1:00 PM EDT\nBoys' Soccer\nVarsity\nvs Lake Catholic\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n8/25\n7:00 PM EDT\nBoys' Soccer\nVarsity\n@Mayfield\nAway\nWildcat Stadium\nScheduled\nWatch\nDirections\nSAT\n8/29\n7:00 PM EDT\nBoys' Soccer\nVarsity\n@Westlake\nAway\nRead Stadium at Lee Burneson Middle School\n3–5\nLOSS\nDirections\nTUE\n9/1\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Twinsburg\nVeterans Stadium\nScheduled\nWatch\nDirections\nSAT\n9/5\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Hudson\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n9/8\n7:30 PM EDT\nBoys' Soccer\nVarsity\n@Revere\nAway\nJoe Pappano Stadium\n2–3\nLOSS\nDirections\nTHU\n9/10\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Lake Catholic\nVeterans Stadium\nScheduled\nWatch\nDirections\nDiscover more\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nUpskill Teams\nTUE\n9/15\n7:30 PM EDT\nBoys' Soccer\nVarsity\n@Kenston\nAway\nKenston Bomber Stadium\n0–1\nLOSS\nDirections\nSAT\n9/19\n1:00 PM EDT\nBoys' Soccer\nVarsity\n@Stow-Munroe Falls\nAway\nSMFHS Soccer Stadium\nScheduled\nWatch\nDirections\nTUE\n9/22\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Nordonia\nVeterans Stadium\n3–2\nGREENMEN WIN\nDirections\nTHU\n9/24\n7:00 PM EDT\nBoys' Soccer\nVarsity\n@West Geauga Local Schools\nAway\nHowell Field\nScheduled\nWatch\nDirections\nTUE\n9/29\n7:15 PM EDT\nBoys' Soccer\nVarsity\n@Barberton\nAway\nSharkey Stadium\nScheduled\nWatch\nDirections\nTHU\n10/1\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Chagrin Falls Schools\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n10/6\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Copley\nVeterans Stadium\n3–0\nGREENMEN WIN\nDirections\nSAT\n10/10\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Solon\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n10/13\n7:00 PM EDT\nBoys' Soccer\nVarsity\nvs Avon\nVeterans Stadium\nScheduled\nWatch\nDirections\nMON\n10/19\n12:00 AM EDT\nBoys' Soccer\nVarsity\nTournament event\nOHSAA NE District Boys Soccer Sectional Semi-Final D3\n22 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nDiscover more\nTrain Managers\ngame\nTry New Games\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nsports\nWED\n10/21\n12:00 AM EDT\nBoys' Soccer\nVarsity\nTournament event\nOHSAA NE District Boys Soccer Sectional Final D3\n43 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nTHU\n10/29\n12:00 AM EDT\nBoys' Soccer\nVarsity\nTournament event\nOHSAA NE District Boys Soccer D3\n22 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nAurora City Schools\nPowered by"
     },
     {
       "name": "Girls Soccer",
+      "code": "SO",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "SO",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=W",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=W",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Soccer&gender=Girls",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Soccer&gender=Girls",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SO&team=W",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-soccer/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nFind Schools\nGet Sports Gear\nsports\nEnroll in Classes\nBasketball\nGet Hoops Gear\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n5 - 0 - 1\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nWED\n8/5\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Gilmour Academy\nAway\nWeber Stadium\nScheduled\nWatch\nDirections\nSAT\n8/8\n12:00 PM EDT\nGirls' Soccer\nVarsity\n@Archbishop Hoban\nAway\nArchbishop Hoban High School\n2–1\nGREENMEN WIN\nDirections\nTUE\n8/11\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Chardon\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n8/13\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Theodore Roosevelt\nAway\nStanton Middle School\nScheduled\nWatch\nDirections\nMON\n8/17\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Solon\nVeterans Stadium\nScheduled\nWatch\nDirections\nWED\n8/26\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Mayfield\nVeterans Stadium\n3–1\nGREENMEN WIN\nDirections\nMON\n8/31\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Beaumont School\nVeterans Stadium\n3–0\nGREENMEN WIN\nDirections\nWED\n9/2\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Twinsburg\nAway\nTwinsburg Tiger Stadium\nScheduled\nWatch\nDirections\nSAT\n9/5\n2:00 PM EDT\nGirls' Soccer\nVarsity\nvs West Geauga Local Schools\nVeterans Stadium\nScheduled\nWatch\nDirections\nWED\n9/9\n7:30 PM EDT\nGirls' Soccer\nVarsity\nvs Revere\nVeterans Stadium\nScheduled\nWatch\nDirections\nDiscover more\nUpskill Teams\nTrain Managers\nTry New Games\ngame\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nSAT\n9/12\n3:00 PM EDT\nGirls' Soccer\nVarsity\nvs Streetsboro City Schools\nVeterans Stadium\n2–0\nGREENMEN WIN\nDirections\nWED\n9/16\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Kenston\nVeterans Stadium\nScheduled\nWatch\nDirections\nSAT\n9/19\n9:00 AM EDT\nGirls' Soccer\nVarsity\n@Field Local Schools\nAway\nKenneth Lohr Stadium\nScheduled\nWatch\nDirections\nMON\n9/21\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Berkshire Local Schools\nAway\nBerkshire Local Schools Great Lakes Cheese Stadium\nScheduled\nWatch\nDirections\nWED\n9/23\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Nordonia\nAway\nBoliantz Stadium\nScheduled\nWatch\nDirections\nMON\n9/28\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Cuyahoga Valley Christian Academy\nAway\nRoyals Stadium\nScheduled\nWatch\nDirections\nWED\n9/30\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Barberton\nVeterans Stadium\nScheduled\nWatch\nDirections\nWED\n10/7\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Copley\nAway\nCopley High School\n4–0\nGREENMEN WIN\nDirections\nSAT\n10/10\n3:00 PM EDT\nGirls' Soccer\nVarsity\nvs Stow-Munroe Falls\nVeterans Stadium\nCancelled\nDirections\nMON\n10/12\n7:00 PM EDT\nGirls' Soccer\nVarsity\nvs Revere\nVeterans Stadium\nScheduled\nWatch\nDirections\nDiscover more\nGet Sports Gear\nsports\nEnroll in Classes\nBasketball\nGet Hoops Gear\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nUpskill Teams\nTHU\n10/15\n7:00 PM EDT\nGirls' Soccer\nVarsity\n@Chagrin Falls Schools\nAway\nHarris Stadium\n0–0\nTie\nDirections\nTHU\n10/22\n12:00 AM EDT\nGirls' Soccer\nVarsity\nTournament event\nOHSAA NE District Girls Soccer Sectional Final D3\n40 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nTUE\n10/27\n12:00 AM EDT\nGirls' Soccer\nVarsity\nTournament event\nOHSAA NE District Girls Soccer District Semi-Final D3\n24 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nSAT\n10/31\n12:00 AM EDT\nGirls' Soccer\nVarsity\nTournament event\nOHSAA NE District Girls Soccer District Final D3\n10 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nTUE\n11/3\n7:00 PM EST\nGirls' Soccer\nVarsity\n@Revere\nAway\nByers Field\n1–0\nGREENMEN WIN\nDirections\nSAT\n11/7\n12:00 PM EST\nGirls' Soccer\nVarsity\nvs Gilmour Academy\nMarion L. Steele High School\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Softball",
-      "events": [],
-      "roster": [],
-      "staff": [],
       "code": "SB",
+      "events": [
+        {
+          "id": "softball-3-29-revere",
+          "dateLabel": "Sun, Mar 29, 2026",
+          "time": "5:00pm",
+          "opponent": "Revere*",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "softball-3-30-gilmour-academy",
+          "dateLabel": "Mon, Mar 30, 2026",
+          "time": "5:00pm",
+          "opponent": "Gilmour Academy",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "softball-4-5-barberton",
+          "dateLabel": "Sun, Apr 5, 2026",
+          "time": "5:00pm",
+          "opponent": "Barberton*",
+          "home": false,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "softball-4-19-revere",
+          "dateLabel": "Sun, Apr 19, 2026",
+          "time": "5:00pm",
+          "opponent": "Revere*",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "softball-4-26-barberton",
+          "dateLabel": "Sun, Apr 26, 2026",
+          "time": "5:00pm",
+          "opponent": "Barberton*",
+          "home": true,
+          "venue": "",
+          "status": "Scheduled",
+          "result": "",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
+          "sourceName": "MaxPreps"
+        }
+      ],
+      "roster": [],
+      "staff": [
+        {
+          "name": "Sam Petrash",
+          "role": "Head Coach"
+        },
+        {
+          "name": "Sarah Ross",
+          "role": "Head Coach"
+        },
+        {
+          "name": "All-Time Roster",
+          "role": "Head Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SB",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SB",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Softball",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Softball",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SB",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/softball/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Retrieved from MaxPreps supplemental schedule",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from MaxPreps"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nMore sports\nAll teams\nVarsity\nJV\nPrint season\nShow All Records\nVarsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nNo games scheduled for this selection.\n\nAurora City Schools\nPowered by"
     },
     {
       "name": "Swimming and Diving",
+      "code": "SW",
       "events": [],
       "roster": [],
-      "staff": [],
-      "code": "SW",
+      "staff": [
+        {
+          "name": "Michael Kilroy",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "SV",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Steve Vanderschie",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Girls' Swimming",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "School & district staff",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SW",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SW",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Swimming",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Swimming",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=SW",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/swimming/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from DragonFly"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSwimming\nMore sports\nAll\nBoys\nGirls\nMixed\nAll teams\nVarsity\nJV\nMiddle School\n7th/8th\n8th Grade\nPrint season\nShow All Records\nBoys' Swimming · Varsity\nOverall\n-\nGirls' Swimming · Varsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nWED\n12/2/26\n6:00 PM EST\nGirls' Swimming\nVarsity\n@Mayfield\nAway\nMHS-Pool\nScheduled\nWatch\nDirections\nWED\n12/2/26\n6:00 PM EST\nBoys' Swimming\nVarsity\n@Mayfield\nAway\nMHS-Pool\nScheduled\nWatch\nDirections\nFRI\n12/4/26\n5:00 PM EST\nGirls' Swimming\nVarsity\n@Revere\nAway\nAkron General Wellness Center - West\nScheduled\nWatch\nDirections\nFRI\n12/4/26\n5:00 PM EST\nBoys' Swimming\nVarsity\n@Revere\nAway\nAkron General Wellness Center - West\nScheduled\nWatch\nDirections\nTHU\n12/10/26\n6:30 PM EST\nMixed Swimming\nVarsity\nvs Twinsburg\nHiram College Pool\nScheduled\nWatch\nDirections\nSAT\n12/12/26\n9:30 AM EST\nBoys' Swimming\nVarsity\n8 Schools (Expand)\nSolon High School\nScheduled\nWatch\nDirections\nSAT\n12/12/26\n9:30 AM EST\nGirls' Swimming\nVarsity\n7 Schools (Expand)\nSolon High School\nScheduled\nWatch\nDirections\nSAT\n12/12/26\n12:30 PM EST\nBoys' Swimming\nVarsity\n8 Schools (Expand)\nSolon High School\nScheduled\nWatch\nDirections\nSAT\n12/12/26\n12:30 PM EST\nGirls' Swimming\nVarsity\n7 Schools (Expand)\nSolon High School\nScheduled\nWatch\nDirections\nWED\n1/6/27\n6:30 PM EST\nMixed Swimming\nVarsity\nvs Kenston\nHiram College Pool\nScheduled\nWatch\nDirections\nDiscover more\nFind Schools\nGet Sports Gear\nsports\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nMON\n1/11/27\n5:30 PM EST\nMixed Swimming\nVarsity\n@Western Reserve Academy\nAway\nWRA Natatorium\nScheduled\nWatch\nDirections\nWED\n1/13/27\n5:30 PM EST\nMixed Swimming\nVarsity\n3 Schools (Expand)\nWadsworth High School\nScheduled\nWatch\nDirections\nWED\n1/13/27\n6:30 PM EST\nMixed Swimming\nVarsity\nSW\nvs Hiram College Pool\nHiram College Pool\nScheduled\nWatch\nDirections\nWED\n1/20/27\n5:00 PM EST\nMixed Swimming\nVarsity\n@Barberton\nAway\nLake Anna YMCA\nCancelled\nDirections\nSAT\n1/23/27\n10:00 AM EST\nMixed Swimming\nVarsity\n@Mentor\nAway\nPerry High School\nScheduled\nWatch\nDirections\nWED\n1/27/27\n6:30 PM EST\nMixed Swimming\nVarsity\nvs Copley\nHiram College Pool\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Boys Tennis",
+      "code": "TE",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "TE",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=M",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=M",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Tennis&gender=Boys",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Tennis&gender=Boys",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=M",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/boys-tennis/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nTennis\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nShow All Records\nVarsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nWED\n4/7\n4:00 PM EDT\nBoys' Tennis\nVarsity\n@Kenston\nAway\nKenston Tennis Courts\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Girls Tennis",
+      "code": "TE",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "TE",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=W",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=W",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Tennis&gender=Girls",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Tennis&gender=Girls",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TE&team=W",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/girls-tennis/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nTennis\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nPrint season\nDiscover more\nUpskill Teams\nTrain Managers\ngame\nTry New Games\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nShow All Records\nVarsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nMON\n8/10\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Mentor\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nTUE\n8/11\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Walsh Jesuit\nAway\nTennis courts\nScheduled\nWatch\nDirections\nFRI\n8/14\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Chagrin Falls Schools\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nWED\n8/19\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Mayfield\nAway\nHighland Heights Park Tennis Courts\nScheduled\nWatch\nDirections\nTHU\n8/20\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Brecksville-Broadview Heights\nAway\nBrecksville-Broadview Heights High School\nScheduled\nWatch\nDirections\nMON\n8/24\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Twinsburg\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nTUE\n8/25\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Chardon\nAway\nRohr Tennis Center\nScheduled\nWatch\nDirections\nWED\n8/26\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Revere\nAway\nRevere Tennis Courts\nScheduled\nWatch\nDirections\nTHU\n8/27\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Strongsville\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nTUE\n9/1\n4:30 PM EDT\nGirls' Tennis\nVarsity\n@Beachwood High /\nAway\nBeachwood High School\nScheduled\nWatch\nDirections\nDiscover more\nFind Schools\nsports\nGet Sports Gear\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nWED\n9/2\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Kenston\nAway\nKenston Tennis Courts\nScheduled\nWatch\nDirections\nTHU\n9/3\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Stow-Munroe Falls\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nSAT\n9/5\n9:00 AM EDT\nGirls' Tennis\nVarsity\n5 Schools (Expand)\nJohn Paul Kelly Memorial Tennis Courts\nCancelled\nDirections\nTUE\n9/8\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Nordonia\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nWED\n9/9\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Barberton\nAway\nBHS Tennis Courts\nScheduled\nWatch\nDirections\nTHU\n9/10\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Cuyahoga Valley Christian Academy\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nFRI\n9/11\n4:30 PM EDT\nGirls' Tennis\nVarsity\nvs Western Reserve Academy\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nMON\n9/14\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Copley\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nTUE\n9/15\n4:30 PM EDT\nGirls' Tennis\nVarsity\nvs Geneva High/Middle School\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nTHU\n9/17\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Highland MS/HS\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nDiscover more\nGet Sports Gear\nsports\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nUpskill Teams\nFRI\n9/18\n8:00 AM EDT\nGirls' Tennis\nVarsity\n8 Schools (Expand)\nHighland High School\nScheduled\nWatch\nDirections\nTUE\n9/22\n4:00 PM EDT\nGirls' Tennis\nVarsity\nvs Hathaway Brown School\nAurora City Schools Tennis Courts\nScheduled\nWatch\nDirections\nTHU\n9/24\n4:00 PM EDT\nGirls' Tennis\nVarsity\n@Shaker Hts\nAway\nTennis Courts\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Track and Field",
+      "code": "TO",
       "events": [],
       "roster": [],
       "staff": [],
-      "code": "TO",
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TO",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TO",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Track%2C+Outdoor",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Track%2C+Outdoor",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=TO",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/track-field/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Not yet publicly retrieved"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nTrack, Outdoor\nMore sports\nAll\nBoys\nGirls\nMixed\nAll teams\nVarsity\nJV\nMiddle School\n7th/8th\nPrint season\nShow All Records\nBoys' Track, Outdoor · Varsity\nOverall\n-\nGirls' Track, Outdoor · Varsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nTUE\n4/6\n5:00 PM EDT\nMixed Track, Outdoor\nVarsity\nvs Kenston\nVeterans Stadium\nScheduled\nWatch\nDirections\nTHU\n4/15\n5:00 PM EDT\nMixed Track, Outdoor\nVarsity\n6 Schools (Expand)\nVeterans Stadium\nScheduled\nWatch\nDirections\nTUE\n4/20\n5:00 PM EDT\nMixed Track, Outdoor\nVarsity\nvs Mayfield\nVeterans Stadium\nScheduled\nWatch\nDirections\nFRI\n5/7\n3:00 PM EDT\nMixed Track, Outdoor\nVarsity\n8 Schools (Expand)\nRocky River High School\nScheduled\nWatch\nDirections\nAurora City Schools\nPowered by"
     },
     {
       "name": "Volleyball",
-      "events": [],
-      "roster": [],
-      "staff": [],
       "code": "VB",
+      "events": [
+        {
+          "id": "volleyball-8-22-st-ursula-academy",
+          "dateLabel": "Sat, Aug 22, 2026",
+          "time": "12:00pm",
+          "opponent": "St. Ursula Academy",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 2-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-8-22-findlay",
+          "dateLabel": "Sat, Aug 22, 2026",
+          "time": "1:00pm",
+          "opponent": "Findlay",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 2-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-8-25-mayfield",
+          "dateLabel": "Tue, Aug 25, 2026",
+          "time": "7:00pm",
+          "opponent": "Mayfield*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-8-27-twinsburg",
+          "dateLabel": "Thu, Aug 27, 2026",
+          "time": "7:00pm",
+          "opponent": "Twinsburg*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-8-29-hudson",
+          "dateLabel": "Sat, Aug 29, 2026",
+          "time": "12:00pm",
+          "opponent": "Hudson",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-1-revere",
+          "dateLabel": "Tue, Sep 1, 2026",
+          "time": "7:00pm",
+          "opponent": "Revere*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-3-kenston",
+          "dateLabel": "Thu, Sep 3, 2026",
+          "time": "6:30pm",
+          "opponent": "Kenston*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "L 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-5-mentor",
+          "dateLabel": "Sat, Sep 5, 2026",
+          "time": "12:00pm",
+          "opponent": "Mentor",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-8-nordonia",
+          "dateLabel": "Tue, Sep 8, 2026",
+          "time": "7:00pm",
+          "opponent": "Nordonia*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-10-barberton",
+          "dateLabel": "Thu, Sep 10, 2026",
+          "time": "7:00pm",
+          "opponent": "Barberton*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-12-cvca",
+          "dateLabel": "Sat, Sep 12, 2026",
+          "time": "12:00pm",
+          "opponent": "CVCA",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-15-copley",
+          "dateLabel": "Tue, Sep 15, 2026",
+          "time": "7:00pm",
+          "opponent": "Copley*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-17-mayfield",
+          "dateLabel": "Thu, Sep 17, 2026",
+          "time": "7:00pm",
+          "opponent": "Mayfield*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-22-twinsburg",
+          "dateLabel": "Tue, Sep 22, 2026",
+          "time": "7:00pm",
+          "opponent": "Twinsburg*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-24-revere",
+          "dateLabel": "Thu, Sep 24, 2026",
+          "time": "7:00pm",
+          "opponent": "Revere*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-2",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-9-29-kenston",
+          "dateLabel": "Tue, Sep 29, 2026",
+          "time": "7:00pm",
+          "opponent": "Kenston*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-1-nordonia",
+          "dateLabel": "Thu, Oct 1, 2026",
+          "time": "6:30pm",
+          "opponent": "Nordonia*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-3-roosevelt",
+          "dateLabel": "Sat, Oct 3, 2026",
+          "time": "11:00am",
+          "opponent": "Roosevelt",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-1",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-6-barberton",
+          "dateLabel": "Tue, Oct 6, 2026",
+          "time": "7:00pm",
+          "opponent": "Barberton*",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-8-copley",
+          "dateLabel": "Thu, Oct 8, 2026",
+          "time": "7:00pm",
+          "opponent": "Copley*",
+          "home": false,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-22-lutheran-east",
+          "dateLabel": "Thu, Oct 22, 2026",
+          "time": "7:00pm",
+          "opponent": "Lutheran East**",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-27-hawken",
+          "dateLabel": "Tue, Oct 27, 2026",
+          "time": "7:00pm",
+          "opponent": "Hawken***",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "W 3-0",
+          "directionsUrl": "",
+          "streamUrl": "",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        },
+        {
+          "id": "volleyball-10-29-cvca",
+          "dateLabel": "Thu, Oct 29, 2026",
+          "time": "7:00pm",
+          "opponent": "CVCA**",
+          "home": true,
+          "venue": "",
+          "status": "Final",
+          "result": "L 3-1",
+          "directionsUrl": "",
+          "streamUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceUrl": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
+          "sourceName": "MaxPreps"
+        }
+      ],
+      "roster": [
+        {
+          "number": "2",
+          "name": "Whitley Rockhill\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "3",
+          "name": "Elizabeth Horvath",
+          "position": ""
+        },
+        {
+          "number": "6",
+          "name": "Dylan Tschudy\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "8",
+          "name": "Lily Carnahan",
+          "position": ""
+        },
+        {
+          "number": "9",
+          "name": "Betsy Voytilla",
+          "position": ""
+        },
+        {
+          "number": "12",
+          "name": "Aubrey Verdova\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "14",
+          "name": "Kaylie Liepins\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "16",
+          "name": "Sarah Dwyer",
+          "position": ""
+        },
+        {
+          "number": "17",
+          "name": "Stella Puin",
+          "position": ""
+        },
+        {
+          "number": "20",
+          "name": "Gigi Goedert\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "21",
+          "name": "Presley Courtad\nClaimed profile",
+          "position": ""
+        },
+        {
+          "number": "22",
+          "name": "Paige Yankowski",
+          "position": ""
+        },
+        {
+          "number": "24",
+          "name": "Josie Schadle",
+          "position": ""
+        },
+        {
+          "number": "25",
+          "name": "Giuliana Kaplan",
+          "position": ""
+        },
+        {
+          "number": "26",
+          "name": "Julia Roberto",
+          "position": ""
+        }
+      ],
+      "staff": [
+        {
+          "name": "Alyssa Speakman",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Emma Strobel",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Katie Cicione",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Roster last updated on Oct 9, 2026 @ 5:55am (GMT)",
+          "role": "Head Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=VB",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=VB",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Volleyball",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Volleyball",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=VB",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/volleyball/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Retrieved from MaxPreps supplemental schedule",
+        "roster": "Retrieved from MaxPreps",
+        "staff": "Retrieved from MaxPreps"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nVolleyball\nMore sports\nAll\nBoys\nGirls\nAll teams\nVarsity\nJV\nFreshman\n7th Grade\n8th Grade\nPrint season\nShow All Records\nBoys' Volleyball · Varsity\nOverall\n-\nGirls' Volleyball · Varsity\nOverall\n0 - 0\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nTHU\n8/6\n5:30 PM EDT\nGirls' Volleyball\nVarsity\nvs North Royalton MS/HS\nAurora High School\nScheduled\nWatch\nDirections\nTHU\n8/13\n5:00 PM EDT\nGirls' Volleyball\nVarsity\n4 Schools (Expand)\nAvon High School - Main Gym\nScheduled\nWatch\nDirections\nSAT\n8/22\n12:00 PM EDT\nGirls' Volleyball\nVarsity\n@St. Ursula Academy - Toledo\nAway\nFHS Main Gym\nScheduled\nWatch\nDirections\nSAT\n8/22\n1:00 PM EDT\nGirls' Volleyball\nVarsity\n@Findlay\nAway\nFHS Main Gym\nScheduled\nWatch\nDirections\nTUE\n8/25\n7:00 PM EDT\nGirls' Volleyball\nVarsity\n@Mayfield\nAway\nMHS-Main Gym\nScheduled\nWatch\nDirections\nTHU\n8/27\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Twinsburg\nAurora High School\nScheduled\nWatch\nDirections\nSAT\n8/29\n12:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Hudson\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n9/1\n7:00 PM EDT\nGirls' Volleyball\nVarsity\n@Revere\nAway\nRevere Main Gymnasium\nScheduled\nWatch\nDirections\nTHU\n9/3\n6:30 PM EDT\nGirls' Volleyball\nVarsity\n@Kenston\nAway\nKenston Main Gym\nScheduled\nWatch\nDirections\nSAT\n9/5\n12:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Mentor\nAurora High School\nScheduled\nWatch\nDirections\nDiscover more\nUpskill Teams\nTrain Managers\nTry New Games\ngame\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nTUE\n9/8\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Nordonia\nAurora High School\nScheduled\nWatch\nDirections\nTHU\n9/10\n7:00 PM EDT\nGirls' Volleyball\nVarsity\n@Barberton\nAway\nBarberton HS Main Gym\nScheduled\nWatch\nDirections\nSAT\n9/12\n12:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Cuyahoga Valley Christian Academy\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n9/15\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Copley\nAurora High School\nScheduled\nWatch\nDirections\nTHU\n9/17\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Mayfield\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n9/22\n7:00 PM EDT\nGirls' Volleyball\nVarsity\n@Twinsburg\nAway\nTwinsburg High School Gymnasium\nScheduled\nWatch\nDirections\nTHU\n9/24\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Revere\nAurora High School\nScheduled\nWatch\nDirections\nTUE\n9/29\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Kenston\nAurora High School\nScheduled\nWatch\nDirections\nTHU\n10/1\n6:30 PM EDT\nGirls' Volleyball\nVarsity\n@Nordonia\nAway\nHugh Griffith Memorial Gymnasium\nScheduled\nWatch\nDirections\nSAT\n10/3\n11:00 AM EDT\nGirls' Volleyball\nVarsity\nvs Theodore Roosevelt\nAHS Varsity Gym\nScheduled\nWatch\nDirections\nDiscover more\nFind Schools\nGet Sports Gear\nsports\nEnroll in Classes\nGet Hoops Gear\nBasketball\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nTUE\n10/6\n7:00 PM EDT\nGirls' Volleyball\nVarsity\nvs Barberton\nAurora High School\nScheduled\nWatch\nDirections\nTHU\n10/8\n7:00 PM EDT\nGirls' Volleyball\nVarsity\n@Copley\nAway\nCopley High School\nScheduled\nWatch\nDirections\nTHU\n10/22\n12:00 AM EDT\nGirls' Volleyball\nVarsity\nTournament event\nOHSAA NE District Volleyball Sectional Final Division III\n34 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nTUE\n10/27\n12:00 AM EDT\nGirls' Volleyball\nVarsity\nTournament event\nOHSAA NE District Volleyball District Semi-Final Division III\n27 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nTHU\n10/29\n12:00 AM EDT\nGirls' Volleyball\nVarsity\nTournament event\nOHSAA NE District Volleyball District Final Division III\n12 Schools (Expand)\nOHSAA Northeast District\nScheduled\nWatch\nDirections\nExpand tournament list (1 game)\nAurora City Schools\nPowered by"
     },
     {
       "name": "Wrestling",
+      "code": "WR",
       "events": [],
       "roster": [],
-      "staff": [],
-      "code": "WR",
+      "staff": [
+        {
+          "name": "Aaron Grossman",
+          "role": "Assistant Coach"
+        },
+        {
+          "name": "Latest Videos",
+          "role": "Assistant Coach"
+        }
+      ],
+      "seasonRecord": null,
       "links": {
         "schedule": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=WR",
         "about": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=WR",
-        "roster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/roster/",
-        "staff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/staff/",
+        "roster": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/roster?sport=Wrestling",
+        "staff": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/staff?sport=Wrestling",
         "maxpreps": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/",
         "maxprepsSchedule": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/schedule/",
         "maxprepsRoster": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/roster/",
         "maxprepsStaff": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/staff/"
       },
+      "sources": [
+        {
+          "name": "DragonFly Athletics",
+          "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/about?sport=WR",
+          "priority": 1
+        },
+        {
+          "name": "MaxPreps",
+          "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/wrestling/",
+          "priority": 2
+        }
+      ],
       "dataStatus": {
-        "schedule": "Not yet retrieved in this package",
-        "roster": "Not yet retrieved",
-        "staff": "Not yet retrieved"
-      }
+        "schedule": "Not publicly retrieved",
+        "roster": "Not yet publicly retrieved",
+        "staff": "Retrieved from MaxPreps"
+      },
+      "sourceText": "Skip to content\nState Scores\nState Standings\n⌕\nFind a school\nSign in\nOHIO HIGH SCHOOL ATHLETIC ASSOCIATION\nAurora City Schools\n109 W PIONEER TR, AURORA, OH 44202-9103\n·\nOffice — (330) 954-2008\nDirections\nSchool store\nSchedule\nRoster\nStaff\nDirections\nStore\nAll sports\nBaseball\nBasketball\nCheerleading\nCross Country\nDiving\nFootball\nGolf\nGymnastics\nIce Hockey\nLacrosse\nSoccer\nSoftball\nWrestling\nMore sports\nAll\nBoys\nGirls\nMixed\nAll teams\nVarsity\nJV\nFreshman\nMiddle School\n7th Grade\n7th/8th\n8th Grade\nPrint season\nShow All Records\nBoys' Wrestling · Varsity\nOverall\n-\nGirls' Wrestling · Varsity\nOverall\n-\nMixed Wrestling · Varsity\nOverall\n-\n\nSeason 2026–27 · All times Eastern Show upcoming games\n\nFRI\n11/27/26\n3:00 PM EST\nBoys' Wrestling\nVarsity\n3 Schools (Expand)\nAurora High School\nScheduled\nWatch\nDirections\nSAT\n11/28/26\n9:00 AM EST\nGirls' Wrestling\nVarsity\n24 Schools (Expand)\nNorth High School\nScheduled\nWatch\nFRI\n12/4/26\n4:30 PM EST\nBoys' Wrestling\nVarsity\nSolon Comet Classic\n18 Schools (Expand)\nSolon High School Main Gym\nScheduled\nBracket\nWatch\nDirections\nSAT\n12/5/26\n10:00 AM EST\nBoys' Wrestling\nVarsity\nTournament game\n17 Schools (Expand)\nAvon Lake High School\nScheduled\nWatch\nDirections\nSUN\n12/6/26\n10:00 AM EST\nGirls' Wrestling\nVarsity\nTournament event\nAvon Lake Cobos Classic Girls wrestling Tournament\n39 Schools (Expand)\nAvon Lake High School\nScheduled\nBracket\nWatch\nDirections\nTHU\n12/10/26\n7:00 PM EST\nBoys' Wrestling\nVarsity\nvs Strongsville\nAurora High School\nScheduled\nWatch\nDirections\nFRI\n12/18/26\n2:00 PM EST\nGirls' Wrestling\nVarsity\nTournament event\nFIGHT\n75 Schools (Expand)\nUF Malcolm Athletic Center\nScheduled\nBracket\nWatch\nDirections\nFRI\n12/18/26\n4:30 PM EST\nBoys' Wrestling\nVarsity\nTournament event\nLiberty Classic\n35 Schools (Expand)\nMain Gym\nScheduled\nWatch\nDirections\nSAT\n12/19/26\n9:00 AM EST\nBoys' Wrestling\nVarsity\nTournament event\nLiberty Classic\n26 Schools (Expand)\nMain Gym\nScheduled\nWatch\nDirections\nMON\n12/28/26\n12:00 PM EST\nBoys' Wrestling\nVarsity\n41 Schools (Expand)\nKenston Main Gym\nScheduled\nWatch\nDirections\nDiscover more\nFind Schools\nGet Sports Gear\nsports\nEnroll in Classes\nBasketball\nGet Hoops Gear\nStream Hockey\nHire Coaches\nShop College Gear\nShop Track Spikes\nTUE\n12/29/26\n9:30 AM EST\nBoys' Wrestling\nVarsity\n41 Schools (Expand)\nKenston Main Gym\nScheduled\nWatch\nDirections\nTHU\n1/7/27\n6:00 PM EST\nBoys' Wrestling\nVarsity\n@Padua Franciscan\nAway\nPadua Gymnasium\nScheduled\nWatch\nDirections\nSAT\n1/9/27\n10:00 AM EST\nBoys' Wrestling\nVarsity\n11 Schools (Expand)\nJAG Gymnasium\nScheduled\nWatch\nDirections\nSAT\n1/9/27\n11:00 AM EST\nGirls' Wrestling\nVarsity\nTournament event\nVantage Lady Vikings Invitational\n71 Schools (Expand)\nNorth High School\nScheduled\nBracket\nWatch\nSAT\n1/16/27\n9:00 AM EST\nBoys' Wrestling\nVarsity\n20 Schools (Expand)\nBerkshire Local Schools HS Competition Gym\nScheduled\nWatch\nDirections\nSAT\n1/16/27\n7:00 PM EST\nGirls' Wrestling\nVarsity\nTournament event\nGirls Top Gun\n37 Schools (Expand)\nAlliance High School\nScheduled\nWatch\nDirections\nFRI\n1/22/27\n7:00 PM EST\nBoys' Wrestling\nVarsity\nvs Stow-Munroe Falls\nAurora High School\nScheduled\nWatch\nDirections\nSAT\n1/23/27\n8:00 AM EST\nBoys' Wrestling\nVarsity\n10 Schools (Expand)\nWestlake High School\nScheduled\nWatch\nDirections\nSAT\n1/23/27\n9:00 AM EST\nGirls' Wrestling\nVarsity\n53 Schools (Expand)\nNorthwest High School\nScheduled\nWatch\nDirections\nSAT\n1/30/27\n9:00 AM EST\nBoys' Wrestling\nVarsity\n16 Schools (Expand)\nHighland High School\nScheduled\nWatch\nDirections\nDiscover more\nUpskill Teams\nTrain Managers\ngame\nTry New Games\nBrowse Reference\nSecure Networks\nGet Life Coaching\nFind Therapists\nLearn a Language\nFind Schools\nSUN\n2/7/27\n9:00 AM EST\nGirls' Wrestling\nVarsity\n56 Schools (Expand)\nHugh Griffith Memorial Gymnasium\nScheduled\nWatch\nDirections\nTHU\n2/11/27\n7:00 PM EST\nBoys' Wrestling\nVarsity\n@Nordonia\nAway\nHugh Griffith Memorial Gymnasium\nScheduled\nWatch\nDirections\nTHU\n2/18/27\n7:00 PM EST\nBoys' Wrestling\nVarsity\nvs Mentor\nAurora High School\nScheduled\nWatch\nDirections\nSAT\n2/20/27\n8:00 AM EST\nGirls' Wrestling\nVarsity\nTournament event\nBrunswick High School Girls Wrestling Invitational\n40 Schools (Expand)\nBrunswick High School\nScheduled\nBracket\nWatch\nDirections\nAurora City Schools\nPowered by"
     }
   ],
   "sources": [
     {
       "name": "Aurora All Sports Boosters",
       "url": "https://auroraallsportsboosters.org/",
-      "description": "Official sports directory and links to DragonFly sport pages"
+      "description": "Aurora athletics directory and official DragonFly sport links",
+      "type": "directory"
     },
     {
-      "name": "MaxPreps Aurora Greenmen",
+      "name": "DragonFly Athletics — All Sports",
+      "url": "https://go.dragonflyathletics.com/sites/OHSAA/7VPXNG/schedule?team=all&range=season",
+      "description": "Primary official athletics schedules, events and team links",
+      "type": "primary"
+    },
+    {
+      "name": "MaxPreps — Aurora Greenmen",
       "url": "https://www.maxpreps.com/oh/aurora/aurora-greenmen/",
-      "description": "Supplemental schedules, results, rosters and staff where available"
+      "description": "Supplemental team schedules, results, rosters, staff, standings and video links",
+      "type": "supplemental"
+    },
+    {
+      "name": "Ohio Scholastic Soccer Coaches Association",
+      "url": "https://www.ossca.org/",
+      "description": "Supplemental Ohio soccer schedules and results",
+      "type": "supplemental"
+    },
+    {
+      "name": "GoFan — Aurora High School",
+      "url": "https://gofan.co/school/OH119",
+      "description": "Official event tickets and selected event listings",
+      "type": "tickets"
     }
   ],
+  "notices": [],
   "logoPolicy": {
     "primary": "public/greenmen-logo.png",
-    "primaryDescription": "Exact user-supplied image; no generated or substituted Aurora logo.",
-    "opponentLogos": "Display only when a matching event page supplies a verified official opponent asset. Otherwise omit the logo.",
-    "districtLogo": "Optional only if sourced directly from Aurora City Schools; not used in this build."
+    "primaryDescription": "Exact image supplied by the user; no generated or substituted school marks.",
+    "opponentLogos": "Only exact image assets found in a matching event context on an official source page are retained. Unknown or unverified opponent logos are omitted.",
+    "districtLogo": "Not required; user-supplied mascot is the sole Aurora logo."
   },
-  "refreshNotes": "This package contains the 20-sport directory and prior event snapshot. The GitHub Actions refresh workflow is configured to recheck DragonFly every four hours and attempt supplemental MaxPreps schedule/roster/staff extraction. Dynamic pages may block automated extraction; missing data is labeled rather than invented."
+  "refreshNotes": "The scheduled job reads public DragonFly pages and links. Event extraction depends on publicly rendered content. Rosters/staff/results/streams are only marked as populated when a source exposes verifiable records. Missing data remains explicitly missing; no fabricated records or logos are inserted."
 }
