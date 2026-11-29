@@ -28,6 +28,16 @@ export default function EventCard({ event, showSport = true }) {
           {showSport && <span className="chip">{event.sport}</span>}
           {event.level && <span className="chip ghost">{event.level}</span>}
           <span className="chip ghost">{event.home ? 'Home' : 'Away'}</span>
+          {event.sources?.length > 1 && (
+            <span className="chip verified" title={`Confirmed by: ${event.sources.join(', ')}`}>
+              ✓ {event.sources.length} sources
+            </span>
+          )}
+          {event.resultConflict && (
+            <span className="chip warnchip" title="Sources report different scores; the official source is shown.">
+              Scores differ by source
+            </span>
+          )}
         </div>
         <h3>
           <span className="vs">{event.home ? 'vs' : 'at'}</span> {event.opponent || 'Opponent TBA'}

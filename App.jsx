@@ -5,13 +5,13 @@ import {
 } from 'lucide-react';
 import EventCard from './EventCard';
 import Hero from './Hero';
-import { RosterPanels, StaffPanels, VenuePanels } from './TeamPanels';
+import { ResultSources, RosterPanels, StaffPanels, VenuePanels } from './TeamPanels';
 import {
-  DATA_URL, DRAGONFLY_SCHEDULE, FALLBACK_DATA, LOGO_URL, REFRESH_INTERVAL_MS,
+  DATA_URL, DRAGONFLY_SCHEDULE, FALLBACK_DATA, LOGO_URL, MEET_BASED, REFRESH_INTERVAL_MS,
 } from './constants';
 import {
-  dateParts, isFinished, isPast, isStale, parseEventDate, recordFromEvents,
-  safeUrl, sortByDate, startOfToday, timeAgo,
+  dateParts, inSchoolYear, isFinished, isPast, isStale, parseEventDate, recordFromEvents,
+  safeUrl, schoolYearBounds, sortByDate, startOfToday, timeAgo,
 } from './helpers';
 import { checkForChanges, notificationsEnabled, setNotificationsEnabled } from './notifications';
 
@@ -102,7 +102,12 @@ export default function App() {
     setNotice('Schedule-change alerts are on. They are delivered while this site is open in your browser.');
   }
 
-  const allSports = data.sports || FALLBACK_DATA.sports;
+  const season = schoolYearBounds().label;
+  // Only the current school year is ever shown, even if older records slip into the data file.
+  const allSports = useMemo(
+    () => (data.sports || FALLBACK_DATA.sports).map((s) => ({ ...s, events: (s.events || []).filter(inSchoolYear) })),
+    [data],
+  );
   const chosen = useMemo(
     () => (active === 'All Sports' ? allSports : allSports.filter((s) => s.name === active)),
     [active, allSports],
@@ -165,7 +170,11 @@ export default function App() {
           <div className="empty">
             <CalendarDays size={32} />
             <h3>No {tab === 'Results' ? 'results' : 'upcoming events'} in the data feed yet</h3>
-            <p>New information appears here automatically as soon as it is published. Missing records are never invented.</p>
+            <p>
+              {currentSport && MEET_BASED.has(currentSport.name)
+                ? `${currentSport.name} results are published as meet or tournament results rather than game scores. Use the "Check results on" links above for official times, brackets and placings.`
+                : 'New information appears here automatically as soon as it is published. Missing records are never invented.'}
+            </p>
             <Anchor className="btn solid small" href={officialLink}>Check DragonFly <ExternalLink size={14} /></Anchor>
           </div>
         );
@@ -209,7 +218,7 @@ export default function App() {
       </header>
 
       <div id="top" />
-      <Hero next={next} stats={stats} onOpenSport={chooseSport} />
+      <Hero next={next} stats={stats} season={season} onOpenSport={chooseSport} />
 
       <main className="container">
         {changes.length > 0 && (
@@ -243,7 +252,7 @@ export default function App() {
         <section id="teams" className="teams">
           <div className="sectionHead">
             <div>
-              <div className="eyebrow">GREENMEN SPORTS</div>
+              <div className="eyebrow">GREENMEN SPORTS · {season} SEASON</div>
               <h2>{active === 'All Sports' ? 'All 20 Teams' : active}</h2>
             </div>
             <label className="search">
@@ -279,6 +288,7 @@ export default function App() {
 
             <section className="content">
               {currentSport && (
+                <>
                 <div className="sportIntro">
                   <div>
                     <div className="eyebrow">TEAM CENTER</div>
@@ -287,6 +297,8 @@ export default function App() {
                   </div>
                   <Anchor className="btn outline dark small" href={officialLink}>Official team page <ExternalLink size={14} /></Anchor>
                 </div>
+                <ResultSources sport={currentSport} />
+                </>
               )}
 
               <div className="tabs" role="tablist">
@@ -306,7 +318,7 @@ export default function App() {
           <div>
             <div className="eyebrow">TRUSTED INFORMATION</div>
             <h2>Sources &amp; updates</h2>
-            <p>Data is collected automatically every few hours from public athletics pages. DragonFly is the primary source; others are used to fill gaps and are linked for cross-checking. Nothing is invented — missing information is labeled as missing.</p>
+            <p>Only {season} school-year games are shown. Data is collected automatically every two hours from several public athletics sites. DragonFly is the primary source; MaxPreps and OhioVarsity are cross-checked against it, and a game confirmed by more than one source is marked. Nothing is invented — missing information is labeled as missing.</p>
             <div className="policy">
               <ShieldCheck size={18} />
               <span>Aurora displays only its official logo. Opponent logos appear only when an official event source supplies the image.</span>

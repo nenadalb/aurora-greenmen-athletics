@@ -11,7 +11,7 @@ function Stat({ icon: Icon, value, label }) {
   );
 }
 
-export default function Hero({ next, stats, onOpenSport }) {
+export default function Hero({ next, stats, season, onOpenSport }) {
   const parts = next ? dateParts(next.dateLabel) : null;
   const directions = next ? mapsUrl(next) : '';
 
@@ -19,7 +19,7 @@ export default function Hero({ next, stats, onOpenSport }) {
     <section className="hero">
       <div className="heroInner">
         <div className="heroCopy">
-          <div className="eyebrow light">AURORA CITY SCHOOLS · GREENMEN</div>
+          <div className="eyebrow light">AURORA CITY SCHOOLS · {season} SEASON</div>
           <h1>Every team.<br /><em>Every game.</em></h1>
           <p>Schedules, scores, rosters and coaches for all 20 Aurora High School sports, refreshed automatically throughout the day.</p>
           <div className="heroLinks">

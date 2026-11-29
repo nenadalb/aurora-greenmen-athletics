@@ -30,16 +30,15 @@ export function isFinished(event) {
   return Boolean(event.result) || FINISHED.test(event.status || '');
 }
 
-/** "W-L-T" computed from result strings like "W 36-34"; null if no results yet. */
+/** "W-L-T" from the W / L / T letter of each result; null if no results yet. */
 export function recordFromEvents(events) {
   let w = 0, l = 0, t = 0;
   for (const e of events) {
-    const m = (e.result || '').match(/\b([WLT])\s*(\d+)[-–:](\d+)\b/i);
+    const m = (e.result || '').match(/^\s*([WLT])\b/i);
     if (!m) continue;
-    const a = Number(m[2]);
-    const b = Number(m[3]);
-    if (a > b) w++;
-    else if (a < b) l++;
+    const letter = m[1].toUpperCase();
+    if (letter === 'W') w++;
+    else if (letter === 'L') l++;
     else t++;
   }
   return w + l + t ? `${w}-${l}-${t}` : null;
@@ -127,4 +126,22 @@ export function isPast(event) {
 
 export function isCancelled(event) {
   return /cancel|postpon/i.test(event.status || '');
+}
+
+/** School year runs Aug 1 - Jul 31. */
+export function schoolYearBounds(now = new Date()) {
+  const y = now.getMonth() >= 7 ? now.getFullYear() : now.getFullYear() - 1;
+  return {
+    start: new Date(y, 7, 1),
+    end: new Date(y + 1, 6, 31, 23, 59, 59),
+    label: `${y}-${String((y + 1) % 100).padStart(2, '0')}`,
+  };
+}
+
+/** True when the event date falls inside the current school year. */
+export function inSchoolYear(event) {
+  const d = parseEventDate(event.dateLabel);
+  if (!d) return false;
+  const { start, end } = schoolYearBounds();
+  return d >= start && d <= end;
 }

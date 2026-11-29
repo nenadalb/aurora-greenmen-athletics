@@ -33,3 +33,31 @@ export const FALLBACK_DATA = {
   })),
   sources: [],
 };
+
+/* Where to double-check results for each sport (sites recommended for Ohio high school sports). */
+const BAUM = { name: "Baum's Page", url: 'https://www.baumspage.com/' };
+const OHSAA = { name: 'OHSAA', url: 'https://www.ohsaa.org/' };
+const OHIOVARSITY = { name: 'OhioVarsity', url: 'https://www.ohiovarsity.com/' };
+const MILESPLIT = { name: 'MileSplit Ohio', url: 'https://oh.milesplit.com/' };
+const ATHLETICNET = { name: 'Athletic.net', url: 'https://www.athletic.net/track-and-field-outdoor/usa/high-school/ohio' };
+
+export const RESULT_SOURCES = {
+  Football: [{ name: 'JoeEitel.com', url: 'https://www.joeeitel.com/hsfoot/' }],
+  'Cross Country': [MILESPLIT, ATHLETICNET],
+  'Track and Field': [MILESPLIT, ATHLETICNET],
+  Wrestling: [{ name: 'Trackwrestling', url: 'https://www.trackwrestling.com/' }, BAUM],
+  'Swimming and Diving': [{ name: 'SwimCloud', url: 'https://www.swimcloud.com/' }, BAUM],
+  'Boys Golf': [{ name: "Baum's Page", url: 'https://www.baumspage.com/indexT.php' }, { name: 'iWanamaker', url: 'https://www.iwanamaker.com/' }],
+  'Girls Golf': [{ name: "Baum's Page", url: 'https://www.baumspage.com/indexT.php' }, { name: 'iWanamaker', url: 'https://www.iwanamaker.com/' }],
+  Gymnastics: [OHSAA, OHIOVARSITY],
+  'Ice Hockey': [OHSAA, OHIOVARSITY],
+  'Boys Lacrosse': [OHSAA, OHIOVARSITY],
+  'Girls Lacrosse': [OHSAA, OHIOVARSITY],
+  'Boys Tennis': [OHSAA, OHIOVARSITY],
+  'Girls Tennis': [OHSAA, OHIOVARSITY],
+};
+
+/** Sports whose results are meet / tournament placings rather than game scores. */
+export const MEET_BASED = new Set([
+  'Cross Country', 'Track and Field', 'Wrestling', 'Swimming and Diving', 'Boys Golf', 'Girls Golf',
+]);

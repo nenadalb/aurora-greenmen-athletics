@@ -1,5 +1,5 @@
 import { ExternalLink } from 'lucide-react';
-import { DRAGONFLY_BASE, DRAGONFLY_SCHEDULE } from './constants';
+import { DRAGONFLY_BASE, DRAGONFLY_SCHEDULE, RESULT_SOURCES } from './constants';
 import { mapsUrl, safeUrl } from './helpers';
 
 function Panel({ title, children, linkHref, linkLabel }) {
@@ -94,6 +94,23 @@ export function VenuePanels({ sports }) {
             </p>
           )}
         </Panel>
+      ))}
+    </div>
+  );
+}
+
+/** Row of links for double-checking a sport's results on the recommended sites. */
+export function ResultSources({ sport }) {
+  const links = [
+    { name: 'DragonFly (official)', url: sport.links?.schedule || DRAGONFLY_SCHEDULE },
+    sport.links?.maxprepsSchedule && { name: 'MaxPreps', url: sport.links.maxprepsSchedule },
+    ...(RESULT_SOURCES[sport.name] || []),
+  ].filter(Boolean);
+  return (
+    <div className="resultSources">
+      <span>Check results on</span>
+      {links.map((l) => (
+        <a key={l.name} href={l.url} target="_blank" rel="noreferrer">{l.name} <ExternalLink size={12} /></a>
       ))}
     </div>
   );
